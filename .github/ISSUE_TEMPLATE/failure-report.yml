@@ -1,0 +1,59 @@
+name: Report a mistake
+description: The skill invented something, missed something, or got something wrong.
+title: "[mistake] /loadmod <command>: "
+labels: ["mistake"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Reports like this are how the skill gets better: each confirmed mistake goes into the skill's known-failures files and, where it can be, into a test.
+        **Do not paste client names, private data or confidential screens.** Describe the situation in general terms instead.
+  - type: dropdown
+    id: command
+    attributes:
+      label: Command
+      options: [init, frame, flow, map, states, screen, words, layout, component, look, motion, access, copy, page, critique, "not sure"]
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of mistake
+      options:
+        - Invented a fact, number, rule, price, quote or promise
+        - Built something that harms users (blocks content, fails accessibility, misleads)
+        - Missed something a designer would expect
+        - Wrong or bad design judgement
+        - Too long, or the method showed in the reply
+        - Picked the wrong command, or did not switch on
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What you asked, in general terms
+      placeholder: "e.g. a landing page for a co-working space, goal: book a free day pass"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What it did
+      description: Quote the line or describe the part that was wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have done
+  - type: input
+    id: agent
+    attributes:
+      label: Assistant and model
+      placeholder: "e.g. Claude Code with Opus, Cursor, Codex"
+  - type: input
+    id: version
+    attributes:
+      label: Loadmod version
+      placeholder: "1.0.0"

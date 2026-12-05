@@ -10,11 +10,20 @@ A UX and UI skill for AI assistants. It makes the assistant frame the problem, m
 
 ## Install
 
+Any assistant that reads Agent Skills (Claude Code, Cursor, Codex and many more):
+
 ```bash
 npx skills add loadmod/loadmod
 ```
 
-It works with Claude Code, Cursor, Codex and other assistants that read `SKILL.md` folders. You can also copy `skills/loadmod` into your project's skills folder.
+Claude Code, as a plugin with updates:
+
+```text
+/plugin marketplace add loadmod/loadmod
+/plugin install loadmod@loadmod
+```
+
+Installed as a plugin, the slash command carries the plugin's name: `/loadmod:loadmod critique …`. Plain-language requests work the same either way. You can also copy `skills/loadmod` into your project's skills folder.
 
 ## Use
 
@@ -26,7 +35,15 @@ It works with Claude Code, Cursor, Codex and other assistants that read `SKILL.m
 /loadmod access  --teach            same review, with the reasoning
 ```
 
-Or just ask in plain language. The skill picks the command. In assistants without slash commands, name the skill and the command in your message, such as "use loadmod critique on this screen".
+Or just ask in plain language. The skill picks the command. In assistants without slash commands, name the skill and the command in your message, such as "use loadmod critique on this screen". In Codex, mention it with `$loadmod`.
+
+### Start with these three
+
+- **`critique`** — show it a screen and say who uses it. You get a verdict, what to fix first, and at most seven findings, each tied to an element with a fix. [See a before and after.](docs/before-after/critique/)
+- **`frame`** — before anyone designs, a one-page brief that separates the problem from the requested solution.
+- **`states`** — every empty, loading, error and edge state your mockups skipped, with the copy for each.
+
+### All fifteen
 
 | Layer | Command | What it does |
 |---|---|---|
@@ -58,6 +75,19 @@ Or just ask in plain language. The skill picks the command. In assistants withou
 
 The principles in full are in [`PRINCIPLES.md`](skills/loadmod/PRINCIPLES.md).
 
+## Before and after
+
+The same critique request, with Loadmod and without it, both unedited from the blind tests. Both found the real problem. The difference is what you can act on.
+
+| | With Loadmod | Without |
+|---|---|---|
+| Findings | 7, ranked, each with a fix | About 20, several without a fix |
+| Length | 873 words | 1,353 words |
+| Checks passed (of 5) | 5 | 2 |
+| Blind ranking (of 4 replies) | 1st | 4th |
+
+[Read both replies, with the screenshot.](docs/before-after/critique/)
+
 ## Tested, not just written
 
 The commands were tested blind against the same assistant without them, graded by AI models on fixed checks. Full method, numbers and limits are in [`RESEARCH.md`](RESEARCH.md).
@@ -81,6 +111,10 @@ claude plugin eval . --allow-tools Write,Edit,Bash --scaffold
 ```
 
 It runs each case with and without the skill and grades both. These are real, billed model runs. Every failure we found is written down in [`references/failures/`](skills/loadmod/references/failures/), and the skill reads that file before it replies.
+
+## Found a mistake?
+
+Use the **Report a mistake** form in Issues. Confirmed mistakes go into the skill's known-failures files, and where they can be checked, into a test. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## About
 

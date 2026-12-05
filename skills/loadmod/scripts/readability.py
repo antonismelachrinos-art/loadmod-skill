@@ -27,9 +27,16 @@ def ari(text: str) -> float:
 
 def main() -> int:
     args = sys.argv[1:]
+    if not args or args[0] in ("-h", "--help"):
+        print(__doc__)
+        return 0 if args else 2
     target = None
     if len(args) >= 2 and args[0] == "--target":
-        target = float(args[1])
+        try:
+            target = float(args[1])
+        except ValueError:
+            print(f"--target needs a number, such as 6, not {args[1]!r}.")
+            return 2
         args = args[2:]
     if len(args) != 1:
         print(__doc__)

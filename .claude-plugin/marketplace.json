@@ -1,0 +1,12 @@
+{
+  "name": "loadmod",
+  "description": "Loadmod: UX and UI design skills for AI assistants",
+  "owner": { "name": "Loadmod", "url": "https://loadmod.com" },
+  "plugins": [
+    {
+      "name": "loadmod",
+      "source": "./",
+      "description": "Design in the decision, not after it. Fifteen UX and UI commands, tested blind."
+    }
+  ]
+}

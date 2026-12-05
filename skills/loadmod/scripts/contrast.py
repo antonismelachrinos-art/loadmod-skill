@@ -10,6 +10,7 @@ Prints the ratio and whether it meets the WCAG 2.2 AA thresholds:
     3:1    large text, 24px regular or 18.66px bold and above (1.4.3)
     3:1    UI components and graphical objects (1.4.11)
 """
+import re
 import sys
 
 
@@ -17,8 +18,8 @@ def parse_hex(value: str) -> tuple[int, int, int]:
     h = value.strip().lstrip("#")
     if len(h) == 3:
         h = "".join(c * 2 for c in h)
-    if len(h) != 6:
-        raise ValueError(f"Not a 3- or 6-digit hex colour: {value!r}")
+    if not re.fullmatch(r"[0-9a-fA-F]{6}", h):
+        raise ValueError(f"{value!r} is not a hex colour. Use #RGB or #RRGGBB, such as #1A56DB.")
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
@@ -39,6 +40,9 @@ def contrast_ratio(a: str, b: str) -> float:
 
 
 def main() -> int:
+    if len(sys.argv) == 2 and sys.argv[1] in ("-h", "--help"):
+        print(__doc__)
+        return 0
     if len(sys.argv) != 3:
         print(__doc__)
         return 2

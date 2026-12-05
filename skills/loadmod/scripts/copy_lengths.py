@@ -32,6 +32,9 @@ LIMITS = {
 
 def main() -> int:
     args = sys.argv[1:]
+    if args in (['-h'], ['--help']):
+        print(__doc__)
+        return 0
     if args == ['--list']:
         for role, (n, kind) in LIMITS.items():
             print(f'{role:11} {n:4}  {kind}')
@@ -41,8 +44,11 @@ def main() -> int:
         i = args.index('--limit')
         limit = int(args[i + 1])
         args = args[:i] + args[i + 2:]
-    if len(args) != 2 or (args[0] not in LIMITS and limit is None):
+    if len(args) != 2:
         print(__doc__)
+        return 2
+    if args[0] not in LIMITS and limit is None:
+        print(f"Unknown role {args[0]!r}. Run with --list to see the roles, or pass --limit N for your own.")
         return 2
     role, text = args
     n, kind = LIMITS.get(role, (limit, 'custom'))

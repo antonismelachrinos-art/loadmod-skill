@@ -40,6 +40,9 @@ def css_from(text: str, path: str) -> str:
 
 def main() -> int:
     args = sys.argv[1:]
+    if args in (['-h'], ['--help']):
+        print(__doc__)
+        return 0
     limit = 400.0
     if '--max-ms' in args:
         i = args.index('--max-ms')
@@ -49,8 +52,12 @@ def main() -> int:
         print(__doc__)
         return 2
     path = args[0]
-    with open(path, encoding='utf-8') as fh:
-        css = css_from(fh.read(), path)
+    try:
+        with open(path, encoding='utf-8') as fh:
+            css = css_from(fh.read(), path)
+    except FileNotFoundError:
+        print(f'No file at {path}. Pass a .css or .html file.')
+        return 2
     problems = []
     has_motion = False
     for line_no, line in enumerate(css.splitlines(), 1):

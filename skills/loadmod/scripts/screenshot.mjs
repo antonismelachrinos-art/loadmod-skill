@@ -13,6 +13,10 @@ import { resolve } from 'node:path';
 import { createRequire } from 'node:module';
 
 const args = process.argv.slice(2);
+if (args.includes('--help') || args.includes('-h')) {
+  console.log('Usage: node screenshot.mjs page.html out.png [width] [height] [--grey]');
+  process.exit(0);
+}
 const grey = args.includes('--grey');
 const [input, output, w = '390', h = '844'] = args.filter(a => a !== '--grey');
 if (!input || !output) {

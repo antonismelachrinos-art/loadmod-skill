@@ -11,6 +11,7 @@ What designers report going wrong when they design with AI tools, what they ask 
 - The industry surveys use self-selected samples, and some come from tool vendors with a stake in the answer. Treat their percentages as indications.
 - For sources 1, 6 and 9 the main body of the paper was read, not the final pages. The Figma 2025 figures are taken from press coverage of the report.
 - The "How the kits respond" column is a design response to the findings. The kits' own blind test is described further down.
+- **Limits of our own tests.** Every reply and every grade came from AI models of the same family, and the same family wrote the skill, the requests and the checks; no designer has graded the replies. Some checks reward behaviour the skill instructs, such as marking assumptions, so part of the gap measures compliance with our own rules; the critical checks, against invention and harm, depend least on that. Samples are small, fixes were re-tested on the requests that exposed them, the activation test was simulated from a written list of skills, and the before/after example in `docs/` is the best of three runs.
 
 ## What designers report
 

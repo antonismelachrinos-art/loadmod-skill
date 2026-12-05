@@ -77,7 +77,7 @@ The principles in full are in [`PRINCIPLES.md`](skills/loadmod/PRINCIPLES.md).
 
 ## Before and after
 
-The same critique request, with Loadmod and without it, both unedited from the blind tests. Both found the real problem. The difference is what you can act on.
+One critique request, answered with Loadmod and without it, both unedited from the blind tests. The Loadmod reply shown is the best of three runs; the other two also ranked above the reply without Loadmod. Both found the real problem. The difference is what you can act on.
 
 | | With Loadmod | Without |
 |---|---|---|
@@ -88,19 +88,25 @@ The same critique request, with Loadmod and without it, both unedited from the b
 
 [Read both replies, with the screenshot.](docs/before-after/critique/)
 
-## Tested, not just written
+## How it was tested, and what that does and does not show
 
-The commands were tested blind against the same assistant without them, graded by AI models on fixed checks. Full method, numbers and limits are in [`RESEARCH.md`](RESEARCH.md).
+Each command was run on requests it had not seen, with the skill and without it, and the replies were graded blind against fixed checks. Read the numbers with these limits in mind:
+
+- **Models graded models.** The replies and the grades came from AI models of the same family. No designer has graded them yet. A grader may favour a style it recognises.
+- **We wrote the checks.** Some checks reward behaviour the skill asks for, such as marking assumptions, which a reply without the skill has no reason to do. The critical checks, against invention and harm, depend least on that.
+- **Small samples.** One request per command, three runs with the skill and one without. Fixes were re-tested on the requests that exposed the problem.
+- **The activation test was simulated.** Models chose skills from a written list; it was not measured inside each assistant.
+
+Full method, numbers and every limit are in [`RESEARCH.md`](RESEARCH.md).
 
 | Test | With Loadmod | Without |
 |---|---|---|
 | Checks passed, 14 commands, new requests, three runs each | 94% | 76% |
 | Critical checks (invention, accessibility, harm) | 83% at first; after fixes, 16 of 18, then 6 of 6 on the last two | 50% |
-| Switches on for design work, not for near misses | 19 of 20 design requests, 0 of 20 near misses | |
+| Chosen for design work, not for near misses (simulated, two judges) | 19 of 20 design requests, 0 of 20 near misses | |
 | Replies ranked above the reply without the skill | 33 of 42 | |
 | With a product context file, against without one | 56 of 59 checks | 31 of 59 |
 
-The tests are small and graded by models, not people.
 
 ### Run the tests yourself
 
@@ -110,7 +116,7 @@ Eighteen of the test cases ship with the skill, in [`skills/loadmod/evals/`](ski
 claude plugin eval . --allow-tools Write,Edit,Bash --scaffold
 ```
 
-It runs each case with and without the skill and grades both. These are real, billed model runs. Every failure we found is written down in [`references/failures/`](skills/loadmod/references/failures/), and the skill reads that file before it replies.
+It runs each case with and without the skill and grades both. These are real, billed model runs. Every failure we found is written down in [`references/failures/`](skills/loadmod/references/failures/), and the skill reads them before it replies.
 
 ## Found a mistake?
 

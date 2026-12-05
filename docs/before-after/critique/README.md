@@ -2,6 +2,8 @@
 
 The same request, answered by the same assistant with Loadmod and without it. Both replies are unedited, from the blind stability test in [`RESEARCH.md`](../../../RESEARCH.md).
 
+**Read this as one example, not proof.** The Loadmod reply here is the best of three runs (the other two ranked second and third, still above the reply without Loadmod, which had one run). The replies were graded by an AI model of the same family that wrote them, on checks we wrote; no designer has graded them.
+
 **The request:** "Critique this dashboard before our stakeholder review. Users are store managers who check yesterday's sales on a tablet before opening. Mid-fidelity; anything can change."
 
 ![The dashboard under review](dashboard.png)
@@ -40,4 +42,4 @@ The grader ranked all three Loadmod runs above the reply without it. It called t
 > | Issue | Why it matters | Suggestion |
 > | **Metrics don't match the job.** All six KPIs measure website traffic. | … | Lead with yesterday's net sales, then transactions, average transaction value, and maybe units or items per basket. |
 
-One request and one run each; the full method and its limits are in [`RESEARCH.md`](../../../RESEARCH.md).
+The full method and its limits are in [`RESEARCH.md`](../../../RESEARCH.md).

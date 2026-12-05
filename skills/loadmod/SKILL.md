@@ -4,7 +4,7 @@ description: "UX and UI design partner that puts design into the decision from t
 license: MIT
 compatibility: Works with any agent that reads Agent Skills. Optional scripts need Python 3; scripts/screenshot.mjs needs Node.js and Playwright.
 metadata:
-  author: loadmod
+  author: Antonis Melachrinos, Loadmod
   version: "1.0.0"
   homepage: https://loadmod.com
 ---

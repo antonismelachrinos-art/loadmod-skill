@@ -117,7 +117,7 @@ Use the **Report a mistake** form in Issues. Confirmed mistakes go into the skil
 
 ## About
 
-[YOUR NAME] has worked in design for thirty years. He ran one of the largest design agencies in Greece, built many UX and UI teams, and trains and coaches designers. Loadmod is that experience written down for AI assistants: design as part of the business decision from the first day, for junior and senior designers and for the companies they work in.
+Antonis Melachrinos has worked in design for thirty years. He ran one of the largest design agencies in Greece, built many UX and UI teams, and trains and coaches designers. Loadmod is that experience written down for AI assistants: design as part of the business decision from the first day, for junior and senior designers and for the companies they work in.
 
 [loadmod.com](https://loadmod.com)
 

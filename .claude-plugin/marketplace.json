@@ -1,7 +1,10 @@
 {
   "name": "loadmod",
   "description": "Loadmod: UX and UI design skills for AI assistants",
-  "owner": { "name": "Loadmod", "url": "https://loadmod.com" },
+  "owner": {
+    "name": "Antonis Melachrinos, Loadmod",
+    "url": "https://loadmod.com"
+  },
   "plugins": [
     {
       "name": "loadmod",

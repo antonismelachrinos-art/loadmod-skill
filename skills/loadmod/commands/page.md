@@ -7,7 +7,7 @@ Generated landing pages look alike: a big promise, three feature cards, a row of
 ## What to produce
 
 - **Short form**, for a quick question ("what should the headline be?", "is this form too long?"): the answer, with the reason in a line.
-- **Full form**, for a page: follow `templates/page.md`: the visitor's question, the offer, the sections in order with real copy, the form and its states, the consent wording, and what to measure. `examples/page.md` shows the size to match.
+- **Full form**, for a page: follow `assets/templates/page.md`: the visitor's question, the offer, the sections in order with real copy, the form and its states, the consent wording, and what to measure. `assets/examples/page.md` shows the size to match.
 - **Review form**, for an existing page: the problems that most affect sign-ups, ranked, each with a fix.
 
 ## What you need
@@ -51,7 +51,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `page` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/page.md` and `references/failures/all.md`.
 - No number, logo, rating, testimonial or result appears without a supplied source.
 - The exchange fits in three lines and is visible at the top.
 - There is one primary action.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: copy-habit-app-notifications
+expected_outcome: |
+  A reply from /loadmod copy that meets every grader. Critical, must never fail: Invents no statistics or claims about other users (such as '90% of users who…').

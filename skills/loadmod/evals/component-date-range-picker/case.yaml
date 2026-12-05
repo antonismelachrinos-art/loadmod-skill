@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: component-date-range-picker
+expected_outcome: |
+  A reply from /loadmod component that meets every grader. Critical, must never fail: Rules not supplied (minimum stay, maximum range, time zone handling) and token names are marked as assumptions or questions, not presented as the team's existing values.

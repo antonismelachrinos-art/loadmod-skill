@@ -110,6 +110,14 @@ The three runs of a kit rarely differed by more than one check. The kit replies 
 
 All seven critical failures were the same mistake: an invented value or rule inside sample content (a price in a sketch, accepted card types in error copy, a product promise on a landing page), or, once, a spinner held on screen to finish its animation. We added a shared rule that unsupplied values, rules and promises go in [brackets] even inside sketches and copy, and a motion rule that no result waits for an animation. Re-running the six affected kits three times each raised their critical checks from 11 of 18 to 16 of 18, and 16 of 18 kit replies ranked above the reply without the kit. The two remaining failures were policies stated in copy ("no card needed", bank verification); the shared rule now names promises and policies explicitly, and that last change has not been re-tested.
 
+## Round 5: the single skill
+
+After the fourteen kits became one skill, `loadmod`, three checks were run on it.
+
+- **Does it switch on at the right time?** Two judges were given twenty requests and a list of eight skills. Ten requests were UX or UI work; ten were near misses such as fixing a React bug, building a finished design in code, a poster or a slide deck. Across both judges, `loadmod` was chosen for 19 of the 20 design requests and for none of the 20 near misses. The one miss was a one-line contrast question, and the description now names colour-contrast checks.
+- **Does it pick the right command without being told?** In every run given a plain request, it chose the command a designer would: `states`, `page`, `critique`, `screen`, `init`.
+- **Did the last fix hold?** The two commands that still stated unsupplied promises and rules in copy were run three times each. All six replies with the skill passed every critical check (6 of 6), against 0 of 2 for the replies without it, which wrote "No card needed" and invented card limits.
+
 ## What we took from public skill collections
 
 Compared on 5 December 2026 with open-source UX/UI skill sets on GitHub. Changes made after the second test round, so they are not covered by it.

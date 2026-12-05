@@ -8,7 +8,7 @@ Interface text is how a product explains itself. Left to defaults it turns into 
 
 - **Short form**, for one string such as a label or an error message: the line. Add at most two alternatives with when each fits, the one fact that has to be confirmed before it ships, and one line on a risk such as translation if there is one. No tables.
 - **Review form**, for existing copy: a table with the current text, the proposed text and the reason.
-- **Full form**, for a screen or a flow: follow `templates/words.md`. The copy comes first, screen by screen, ready to place. `examples/words.md` shows the size to match.
+- **Full form**, for a screen or a flow: follow `assets/templates/words.md`. The copy comes first, screen by screen, ready to place. `assets/examples/words.md` shows the size to match.
 
 ## What you need
 
@@ -62,7 +62,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `words` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/words.md` and `references/failures/all.md`.
 - Every button says what it does, or is a platform-standard label in a clear context.
 - Every error says what happened, what it means and what to do.
 - One term per concept, throughout.

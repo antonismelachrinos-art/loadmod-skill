@@ -7,7 +7,7 @@ Visual design that does not start from content priority falls back on fashion: a
 ## What to produce
 
 - **Short form**, for a request to improve an existing screen ("make it look better", "it feels flat"): a diagnosis in two or three lines, three to six changes in order of effect, and a rough sketch of the result. If the designer asked for a specific effect such as a gradient or glass, say where it has a job on this screen and where it does not, and use it where it does.
-- **Full form**, when a layout or spec is asked for: follow `templates/layout.md`, with the sketch near the top. `examples/layout.md` shows the size to match.
+- **Full form**, when a layout or spec is asked for: follow `assets/templates/layout.md`, with the sketch near the top. `assets/examples/layout.md` shows the size to match.
 
 ## What you need
 
@@ -54,7 +54,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `layout` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/layout.md` and `references/failures/all.md`.
 - One element is the most prominent, and one treatment is reserved for the primary action.
 - Every value is a supplied token or is marked as proposed.
 - Every choice has a reason tied to rank, brand or platform.

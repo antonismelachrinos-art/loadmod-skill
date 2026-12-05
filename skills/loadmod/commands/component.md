@@ -7,7 +7,7 @@ A component drawn once, in its default state, gets finished by whoever builds it
 ## What to produce
 
 - **Short form**, for a question such as "do we need a new component for this?": the answer, the reason, and what to reuse or extend.
-- **Full form**, when a spec or documentation is asked for: follow `templates/component.md`. `examples/component.md` shows the size to match.
+- **Full form**, when a spec or documentation is asked for: follow `assets/templates/component.md`. `assets/examples/component.md` shows the size to match.
 
 When the designer asks for more variants or sizes than the product uses, document the ones in use in full. Give the rest as a compact matrix marked "(proposed, unused today)", and put the cost of carrying unused variants in two lines at the top. Do not refuse the request, and do not document nine variants in six sizes as if they all existed.
 
@@ -52,7 +52,7 @@ Use these to think. Write the result in plain words, inside the behaviour and st
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `component` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/component.md` and `references/failures/all.md`.
 - The reuse verdict is stated at the top.
 - Every variant has a use case, or is marked as proposed and unused.
 - Every state is specified or marked as not applying, with a reason.

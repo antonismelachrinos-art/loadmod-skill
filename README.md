@@ -26,7 +26,7 @@ It works with Claude Code, Cursor, Codex and other assistants that read `SKILL.m
 /loadmod access  --teach            same review, with the reasoning
 ```
 
-Or just ask in plain language. The skill picks the command.
+Or just ask in plain language. The skill picks the command. In assistants without slash commands, name the skill and the command in your message, such as "use loadmod critique on this screen".
 
 | Layer | Command | What it does |
 |---|---|---|
@@ -65,11 +65,22 @@ The commands were tested blind against the same assistant without them, graded b
 | Test | With Loadmod | Without |
 |---|---|---|
 | Checks passed, 14 commands, new requests, three runs each | 94% | 76% |
-| Critical checks (invention, accessibility, harm) | 83% at first; the six commands that failed reached 16 of 18 after fixes | 50% |
+| Critical checks (invention, accessibility, harm) | 83% at first; after fixes, 16 of 18, then 6 of 6 on the last two | 50% |
+| Switches on for design work, not for near misses | 19 of 20 design requests, 0 of 20 near misses | |
 | Replies ranked above the reply without the skill | 33 of 42 | |
 | With a product context file, against without one | 56 of 59 checks | 31 of 59 |
 
-The tests are small and graded by models, not people. Every failure we found is written down in [`known-failures.md`](skills/loadmod/references/known-failures.md), and the skill reads that file before it replies.
+The tests are small and graded by models, not people.
+
+### Run the tests yourself
+
+Eighteen of the test cases ship with the skill, in [`skills/loadmod/evals/`](skills/loadmod/evals/): one per command on a request it had not seen, and four that push toward slop (copying a competitor, fake urgency, keyword stuffing, a blocking intro). With Claude Code, from `skills/loadmod`:
+
+```bash
+claude plugin eval . --allow-tools Write,Edit,Bash --scaffold
+```
+
+It runs each case with and without the skill and grades both. These are real, billed model runs. Every failure we found is written down in [`references/failures/`](skills/loadmod/references/failures/), and the skill reads that file before it replies.
 
 ## About
 

@@ -7,7 +7,7 @@ Screens drawn without a flow tend to cover the path where everything works. The 
 ## What to produce
 
 - **Short form**, for a quick ask such as a happy path or one branch: a small step table with what the user does and how the system responds, and two or three lines naming what was left out and the one choice that shapes the flow. No other sections.
-- **Full form**, when a flow is asked for: follow `templates/flow.md`. `examples/flow.md` shows the size to match. Add a Mermaid diagram when the flow has three or more branches or when one is asked for. It is a fenced code block, so it stays readable where it does not render.
+- **Full form**, when a flow is asked for: follow `assets/templates/flow.md`. `assets/examples/flow.md` shows the size to match. Add a Mermaid diagram when the flow has three or more branches or when one is asked for. It is a fenced code block, so it stays readable where it does not render.
 
 ## What you need
 
@@ -47,7 +47,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `flow` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/flow.md` and `references/failures/all.md`.
 - Every user action has a system response.
 - Every branch ends in a named step or end state, and the diagram agrees with the tables.
 - Every failure says what the user can do next and whether their input is kept.

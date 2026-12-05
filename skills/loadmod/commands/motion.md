@@ -7,7 +7,7 @@ Motion added for its own sake is the fastest way to make a product feel generate
 ## What to produce
 
 - **Short form**, for one interaction ("how should this button respond?"): the movement in one line, its duration and easing, the reduced-motion fallback, and the CSS.
-- **Full form**, for a page or a product: follow `templates/motion.md`: the motion budget, the tokens, a table of every animated element with its trigger, property, duration, easing and fallback, and the CSS. `examples/motion.md` shows the size to match.
+- **Full form**, for a page or a product: follow `assets/templates/motion.md`: the motion budget, the tokens, a table of every animated element with its trigger, property, duration, easing and fallback, and the CSS. `assets/examples/motion.md` shows the size to match.
 - **Review form**, for existing motion: run `python3 scripts/motion_lint.py file.css` (or an HTML file) and rank what to cut or change.
 
 ## What you need
@@ -48,7 +48,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `motion` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/motion.md` and `references/failures/all.md`.
 - Every animated element has a job, and there is at most one expressive moment per screen.
 - No duration is over 400 ms except a stated, justified exception.
 - Only `opacity` and `transform` are animated, or the exception is justified.

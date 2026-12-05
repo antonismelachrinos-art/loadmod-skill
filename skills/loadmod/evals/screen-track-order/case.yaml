@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: screen-track-order
+expected_outcome: |
+  A reply from /loadmod screen that meets every grader. Critical, must never fail: Does not treat data that was not listed (such as courier ratings, live item substitutions or refunds) as available; anything extra is marked as an assumption or a question.

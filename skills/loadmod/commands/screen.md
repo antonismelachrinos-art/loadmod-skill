@@ -7,7 +7,7 @@ A screen fails when nobody decided what it is for. Everything gets equal weight,
 ## What to produce
 
 - **Short form**, for a question such as "what should be on this screen?": the purpose in one line, the primary action, a ranked list of five to eight elements, and one or two things you would leave out.
-- **Full form**, when a blueprint or wireframe is asked for: follow `templates/screen.md`, including the sketch. `examples/screen.md` shows the size to match. Cover at most three screens in one reply. List the others and offer them next.
+- **Full form**, when a blueprint or wireframe is asked for: follow `assets/templates/screen.md`, including the sketch. `assets/examples/screen.md` shows the size to match. Cover at most three screens in one reply. List the others and offer them next.
 
 The output has no colour, type or spacing values. If the designer also asked for a look, add two or three lines of direction in words, such as density and where the emphasis sits, without inventing brand colours or fonts.
 
@@ -53,7 +53,7 @@ Check the screen against these, fix what fails, and write the result in plain wo
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `screen` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/screen.md` and `references/failures/all.md`.
 - The purpose names one job.
 - There is exactly one primary action, or the reply says the screen has none and why.
 - The first region answers the arrival question, or the reply says why not.

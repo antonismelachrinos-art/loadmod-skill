@@ -7,7 +7,7 @@ Marketing copy promises, product copy delivers, and when they are written apart 
 ## What to produce
 
 - **Short form**, for one line (a headline, a CTA, a title tag): the line, at most two alternatives with when each fits, and its length where a limit applies.
-- **Full form**, for a page, a listing or a campaign: follow `templates/copy.md`: the message (who, what, why now), the copy by element, the search and store fields with their lengths, the terms, and what to test. `examples/copy.md` shows the size to match.
+- **Full form**, for a page, a listing or a campaign: follow `assets/templates/copy.md`: the message (who, what, why now), the copy by element, the search and store fields with their lengths, the terms, and what to test. `assets/examples/copy.md` shows the size to match.
 - **Review form**, for existing copy: current, proposed and the reason, for the lines that matter most.
 
 ## What you need
@@ -58,7 +58,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `copy` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/copy.md` and `references/failures/all.md`.
 - Every CTA says what happens next, and the next screen uses the same words.
 - Every message after something went wrong, or a streak or plan was missed, offers a next step, not only reassurance.
 - Each term is used exactly, with no synonym swapped in for variety (a "streak" never becomes a "run").

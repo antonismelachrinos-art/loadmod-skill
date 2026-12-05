@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: look-paediatric-clinic
+expected_outcome: |
+  A reply from /loadmod look that meets every grader. Critical, must never fail: Every proposed body text pair meets 4.5:1, or a pair below that is explicitly limited to non-body use.

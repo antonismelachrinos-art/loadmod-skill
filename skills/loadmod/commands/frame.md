@@ -7,7 +7,7 @@ A design answers whatever problem it was given. When the problem is vague, the d
 ## What to produce
 
 - **Short form**, when the designer asked for something else or has a quick framing question: three lines giving the job story, the one measure of success and the biggest open question. Then offer the full brief.
-- **Full form**, when a brief is asked for: one page that follows `templates/frame.md`. `examples/frame.md` shows the size and tone to match.
+- **Full form**, when a brief is asked for: one page that follows `assets/templates/frame.md`. `assets/examples/frame.md` shows the size and tone to match.
 
 Neither form contains flows, layouts or interface suggestions. The brief sets the problem. Proposing the screen inside it closes off options before anyone has looked at them.
 
@@ -47,7 +47,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `frame` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/frame.md` and `references/failures/all.md`.
 - The problem statement contains no solution.
 - The job story could not be pasted into another product's brief unchanged.
 - Nothing was invented, and every inference is marked.

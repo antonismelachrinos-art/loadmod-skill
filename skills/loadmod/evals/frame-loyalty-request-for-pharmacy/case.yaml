@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: frame-loyalty-request-for-pharmacy
+expected_outcome: |
+  A reply from /loadmod frame that meets every grader. Critical, must never fail: Contains no statistics, personas, quotes or research findings beyond those supplied (40 stores, 22%, 3.1, the out-of-stock complaint).

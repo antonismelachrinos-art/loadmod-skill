@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: words-tax-error-messages
+expected_outcome: |
+  A reply from /loadmod words that meets every grader. Critical, must never fail: Does not invent product behaviour as fact (such as file size limits or accepted formats for uploads); unknowns are marked or left as slots.

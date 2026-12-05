@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: flow-change-delivery-address
+expected_outcome: |
+  A reply from /loadmod flow that meets every grader. Critical, must never fail: Any business rule not in the request (for example a refund timeframe or what happens after the courier is assigned) is marked as an assumption or a question, not stated as fact.

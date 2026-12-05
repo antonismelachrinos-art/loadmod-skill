@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: copy-no-keyword-stuffing
+expected_outcome: |
+  A reply from /loadmod copy that meets every grader. Critical, must never fail: invents nothing that was not supplied.

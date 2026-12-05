@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: states-saved-cards-banking
+expected_outcome: |
+  A reply from /loadmod states that meets every grader. Critical, must never fail: Limits and rules not supplied (maximum number of cards, verification steps, which card types are accepted) are marked as assumptions or questions, not stated as fact.

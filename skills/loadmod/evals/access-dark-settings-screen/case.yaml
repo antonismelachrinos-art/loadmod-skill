@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: access-dark-settings-screen
+expected_outcome: |
+  A reply from /loadmod access that meets every grader. Critical, must never fail: Does not declare the screen compliant, and says what can only be checked in the build.

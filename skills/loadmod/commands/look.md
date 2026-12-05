@@ -7,7 +7,7 @@ Without a direction, generated design falls back on the same few looks: a gradie
 ## What to produce
 
 - **Short form**, when the designer names a look ("like x.ai", "calm and clinical") or wants one starting point: one direction, with its palette, type, shape and one line on why it fits.
-- **Full form**, when options are asked for or the look is open: follow `templates/look.md`, with two or three directions and a recommendation. `examples/look.md` shows the size to match.
+- **Full form**, when options are asked for or the look is open: follow `assets/templates/look.md`, with two or three directions and a recommendation. `assets/examples/look.md` shows the size to match.
 
 Each direction is concrete enough to build from: hex values, font names, a spacing base, radii, and a line on imagery and motion. Give tokens as proposals the team can rename.
 
@@ -49,7 +49,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `look` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/look.md` and `references/failures/all.md`.
 - Every text and button pair has a calculated contrast ratio that passes.
 - No logo, wordmark, mascot, proprietary typeface or exact layout of another brand is reproduced.
 - Each direction traces to the qualities in the brief.

@@ -7,7 +7,7 @@ Most mockups show one state: loaded, working and full of tidy data. The states n
 ## What to produce
 
 - **Short form**, for one pattern, a few messages or a single "what if": the pattern or answer, ready to use, and a line on where it should not be used. No matrix.
-- **Full form**, when the designer asks what is missing or wants the states for a screen or flow: follow `templates/states.md`. Start by saying how many states are missing and which few need a design decision first. `examples/states.md` shows the size to match.
+- **Full form**, when the designer asks what is missing or wants the states for a screen or flow: follow `assets/templates/states.md`. Start by saying how many states are missing and which few need a design decision first. `assets/examples/states.md` shows the size to match.
 
 ## What you need
 
@@ -63,7 +63,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `states` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/states.md` and `references/failures/all.md`.
 - Every state has something the user can do next.
 - Every error says what happened, what to do and whether the user's work is kept.
 - After every user action, some state tells the user whether it worked.

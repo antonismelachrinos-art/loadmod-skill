@@ -7,7 +7,7 @@ Feedback such as "consider improving the visual hierarchy" could be written with
 ## What to produce
 
 - **Short form**, for a quick "what do you think?" or a yes-or-no: the verdict in a line or two and the top three problems, each with its fix.
-- **Full form**, when a critique or review is asked for: follow `templates/critique.md`. Open with the verdict and what to fix first. `examples/critique.md` shows the size to match.
+- **Full form**, when a critique or review is asked for: follow `assets/templates/critique.md`. Open with the verdict and what to fix first. `assets/examples/critique.md` shows the size to match.
 
 Give up to seven findings by default, and fewer when fewer are real. If the designer asks for more, or for a specific number, give them: the most important ones in full and the rest as one line each. Never pad to reach a number. If you found fourteen, say fourteen.
 
@@ -77,7 +77,7 @@ Rate the effect on the user's task. When severity depends on something the mater
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `critique` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/critique.md` and `references/failures/all.md`.
 - Every finding names an element the designer can locate.
 - Every finding states a consequence for the user.
 - Every fix can be acted on without a follow-up question.

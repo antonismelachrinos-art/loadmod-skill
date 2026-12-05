@@ -7,7 +7,7 @@ Navigation that mirrors the org chart or a stock template makes users learn the 
 ## What to produce
 
 - **Short form**, for a quick ask such as tidying labels or naming one section: propose the labels in a small table with the current label, the proposed one, the reason, and the condition under which the proposal would be wrong. Ask for the page list in one line if it would change the answer. Always propose something. A reply made only of questions leaves the designer with homework.
-- **Full form**, when a structure is asked for: follow `templates/map.md`, with the tree first. `examples/map.md` shows the size to match.
+- **Full form**, when a structure is asked for: follow `assets/templates/map.md`, with the tree first. `assets/examples/map.md` shows the size to match.
 
 ## What you need
 
@@ -48,7 +48,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `map` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/map.md` and `references/failures/all.md`.
 - The tree contains only supplied items, or additions clearly marked as proposals.
 - Every top task has a path.
 - Every object has exactly one home.

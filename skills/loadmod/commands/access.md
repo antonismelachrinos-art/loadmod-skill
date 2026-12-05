@@ -7,7 +7,7 @@ Advice such as "ensure sufficient contrast" is a reminder, not a review. This sk
 ## What to produce
 
 - **Short form**, for a yes-or-no about compliance or a question about a few colours: the answer in one line, the two to four failures that decide it with their numbers, and what would be needed to confirm. When the designer has to tell someone else, add one sentence they can pass on. For a contrast question, give each pair with its ratio, the result against each threshold and an alternative that passes.
-- **Full form**, when a review is asked for: follow `templates/access.md`. `examples/access.md` shows the size to match.
+- **Full form**, when a review is asked for: follow `assets/templates/access.md`. `assets/examples/access.md` shows the size to match.
 
 ## Scope
 
@@ -80,7 +80,7 @@ A principle that holds only for a sighted user with a steady hand and a pointer 
 
 Check these yourself. Fix what fails. They do not appear in the reply.
 
-- The reply repeats none of the mistakes in the `access` and "All commands" sections of `references/known-failures.md`.
+- The reply repeats none of the mistakes in `references/failures/access.md` and `references/failures/all.md`.
 - Every contrast finding has both colour values and a calculated ratio.
 - Every proposed colour has its own calculated ratio, against each background it will sit on.
 - Every finding names an element and a criterion.

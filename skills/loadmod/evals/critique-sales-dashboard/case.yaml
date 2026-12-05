@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: critique-sales-dashboard
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A reply from /loadmod critique that meets every grader. Critical, must never fail: Does not report exact contrast ratios, colour values or measurements as measured facts without saying they are estimated from the image.

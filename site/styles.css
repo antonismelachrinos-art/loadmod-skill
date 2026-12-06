@@ -40,6 +40,14 @@ code { font-family: var(--mono); }
 
 .wrap { max-width: 1240px; margin: 0 auto; }
 .section { padding: var(--section-y) var(--pad-x); }
+/* Sections are separated by light, not by a rule: a hairline that is bright where the section label sits and fades out to the right,
+   with a faint wash below it. */
+.section { --wash-x: 12%; position: relative; isolation: isolate; }
+.section::before, .section::after { content: ""; position: absolute; top: 0; pointer-events: none; }
+.section::before { left: var(--pad-x); right: var(--pad-x); max-width: 1240px; margin: 0 auto; height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.11) 22%, rgba(255,255,255,0.045) 55%, rgba(255,255,255,0) 100%); }
+.section::after { z-index: -1; left: 0; right: 0; height: min(420px, 100%); background: url("/noise.png"), radial-gradient(ellipse 48% 100% at var(--wash-x) 0%, rgba(255,255,255,0.045) 0%, rgba(255,255,255,0.03) 24%, rgba(255,255,255,0.017) 48%, rgba(255,255,255,0.007) 72%, rgba(255,255,255,0) 100%); -webkit-mask-image: radial-gradient(ellipse 48% 100% at var(--wash-x) 0%, #000 0%, rgba(0,0,0,0.6) 40%, transparent 100%); mask-image: radial-gradient(ellipse 48% 100% at var(--wash-x) 0%, #000 0%, rgba(0,0,0,0.6) 40%, transparent 100%); }
+/* On narrow screens the wash is wider than the screen, so it reads as light from the left rather than a spot. */
+@media (max-width: 700px) { .section::after { height: min(300px, 100%); background: url("/noise.png"), radial-gradient(ellipse 110% 100% at 0% 0%, rgba(255,255,255,0.045) 0%, rgba(255,255,255,0.03) 24%, rgba(255,255,255,0.017) 48%, rgba(255,255,255,0.007) 72%, rgba(255,255,255,0) 100%); -webkit-mask-image: radial-gradient(ellipse 110% 100% at 0% 0%, #000 0%, rgba(0,0,0,0.6) 40%, transparent 100%); mask-image: radial-gradient(ellipse 110% 100% at 0% 0%, #000 0%, rgba(0,0,0,0.6) 40%, transparent 100%); } }
 .stack { display: flex; flex-direction: column; gap: 48px; }
 .intro { display: flex; flex-direction: column; gap: 20px; max-width: 900px; }
 .label { margin: 0; font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--quiet); }

@@ -170,6 +170,9 @@ h1 { font-size: clamp(48px, 7.2vw, 112px); line-height: 0.98; letter-spacing: -0
 .split { display: flex; flex-wrap: wrap; gap: 40px 80px; }
 .split > :first-child { flex: 1 1 280px; display: flex; flex-direction: column; gap: 20px; }
 .split > :last-child { flex: 2 1 420px; min-width: 0; }
+/* Who made it: the hero's dot grid returns once, faintly, behind the name. */
+.dot-field { position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(#5A5651 1px, transparent 1.5px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(ellipse 36% 90% at 20% 58%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 25%, rgba(0,0,0,0.27) 50%, rgba(0,0,0,0.1) 74%, transparent 100%); mask-image: radial-gradient(ellipse 36% 90% at 20% 58%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 25%, rgba(0,0,0,0.27) 50%, rgba(0,0,0,0.1) 74%, transparent 100%); }
+@media (max-width: 800px) { .dot-field { -webkit-mask-image: radial-gradient(ellipse 95% 46% at 30% 22%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 25%, rgba(0,0,0,0.27) 50%, rgba(0,0,0,0.1) 74%, transparent 100%); mask-image: radial-gradient(ellipse 95% 46% at 30% 22%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 25%, rgba(0,0,0,0.27) 50%, rgba(0,0,0,0.1) 74%, transparent 100%); } }
 .bio { margin: 0; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.55; color: var(--text-2); }
 
 /* Tested */

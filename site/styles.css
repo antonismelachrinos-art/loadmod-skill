@@ -106,6 +106,14 @@ h1 { font-size: clamp(48px, 7.2vw, 112px); line-height: 0.98; letter-spacing: -0
 .copy { min-height: 44px; min-width: 96px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--text); color: var(--bg); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
 .copy:hover { background: var(--text-2); }
 .copy:active { transform: translateY(1px); }
+/* Phones: the command stays on one line. The type scales with the screen so thirty characters fit beside the button. */
+@media (max-width: 600px) {
+  .command { padding-left: 16px; }
+  .command code { flex-basis: auto; white-space: nowrap; font-size: clamp(11px, calc((100vw - 164px) / 18.3), 15px); }
+  .copy { min-width: 92px; padding: 0 14px; font-size: 14px; }
+}
+@media (max-width: 374px) { .command { padding-left: 14px; } .copy { min-width: 84px; padding: 0 10px; } }
+@media (max-width: 319px) { .command code { white-space: normal; } }
 
 /* Cards: a lighter grey than the page, rounded, with space between them instead of hairlines */
 .cells { display: flex; flex-wrap: wrap; gap: 12px; }

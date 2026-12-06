@@ -1,31 +1,38 @@
 (function () {
   var announce = document.getElementById('announce');
 
-  // Copy buttons: "Copied ✓" for 2 s; if the clipboard is blocked, select the command and say how to copy it.
+  // Copy buttons are icons. On success the icon becomes a tick and a small label says "Copied" for 2 s.
+  // If the clipboard is blocked, the command is selected and the label says which keys copy it.
   document.querySelectorAll('[data-copy]').forEach(function (button) {
     var timer;
+    var tip;
+    var show = function (state, label, message, ms) {
+      clearTimeout(timer);
+      if (!tip) { tip = document.createElement('span'); tip.className = 'copy-tip'; }
+      tip.textContent = label;
+      button.parentNode.appendChild(tip);
+      button.setAttribute('data-state', state);
+      announce.textContent = message;
+      timer = setTimeout(function () {
+        button.removeAttribute('data-state');
+        if (tip.parentNode) { tip.parentNode.removeChild(tip); }
+        announce.textContent = '';
+      }, ms);
+    };
     button.addEventListener('click', function () {
       var source = document.getElementById(button.getAttribute('data-copy'));
       var text = source.textContent.trim();
-      var reset = function (ms) {
-        clearTimeout(timer);
-        timer = setTimeout(function () { button.textContent = 'Copy'; announce.textContent = ''; }, ms);
-      };
       var failed = function () {
         var range = document.createRange();
         range.selectNodeContents(source);
         var selection = window.getSelection();
         selection.removeAllRanges();
         selection.addRange(range);
-        button.textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? 'Press ⌘C' : 'Press Ctrl+C';
-        announce.textContent = 'Copy blocked. The command is selected: press Ctrl+C or Command+C.';
-        reset(6000);
+        show('failed', /Mac|iPhone|iPad/.test(navigator.platform) ? 'Press ⌘C' : 'Press Ctrl+C', 'Copy blocked. The command is selected: press Ctrl+C or Command+C.', 6000);
       };
       if (!navigator.clipboard) { failed(); return; }
       navigator.clipboard.writeText(text).then(function () {
-        button.textContent = 'Copied ✓';
-        announce.textContent = 'Install command copied';
-        reset(2000);
+        show('copied', 'Copied', 'Install command copied', 2000);
       }, failed);
     });
   });

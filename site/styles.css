@@ -101,19 +101,22 @@ h1 { font-size: clamp(48px, 7.2vw, 112px); line-height: 0.98; letter-spacing: -0
 .hero-art { flex: 0 1 440px; min-width: 260px; max-width: 440px; width: 100%; height: auto; }
 
 /* Command box */
-.command { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; width: 100%; max-width: 620px; padding: 6px 6px 6px 22px; border: 1px solid var(--line-strong); border-radius: 28px; background: var(--surface-2); }
-.command code { flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; font-size: 15px; color: var(--text); }
-.copy { min-height: 44px; min-width: 96px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--text); color: var(--bg); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+/* Every command sits on one line with one icon button, at any width. The type scales with the screen:
+   18.3 and 23.8 are the widths, in em, of the thirty- and thirty-nine-character commands. */
+.command { position: relative; display: flex; align-items: center; gap: 8px; width: 100%; max-width: 620px; padding: 6px 6px 6px 22px; border: 1px solid var(--line-strong); border-radius: 28px; background: var(--surface-2); }
+.command code { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow-x: auto; scrollbar-width: none; font-size: clamp(11px, calc((100vw - 118px) / 18.3), 15px); color: var(--text); }
+.command code::-webkit-scrollbar { display: none; }
+.command.long code { font-size: clamp(10.5px, calc((100vw - 118px) / 23.8), 15px); }
+@media (max-width: 600px) { .command { padding-left: 16px; } }
+@media (max-width: 374px) { .command { padding-left: 14px; } }
+.copy { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: var(--text); color: var(--bg); cursor: pointer; }
 .copy:hover { background: var(--text-2); }
 .copy:active { transform: translateY(1px); }
-/* Phones: the command stays on one line. The type scales with the screen so thirty characters fit beside the button. */
-@media (max-width: 600px) {
-  .command { padding-left: 16px; }
-  .command code { flex-basis: auto; white-space: nowrap; font-size: clamp(11px, calc((100vw - 164px) / 18.3), 15px); }
-  .copy { min-width: 92px; padding: 0 14px; font-size: 14px; }
-}
-@media (max-width: 374px) { .command { padding-left: 14px; } .copy { min-width: 84px; padding: 0 10px; } }
-@media (max-width: 319px) { .command code { white-space: normal; } }
+.copy svg { display: block; }
+.copy .i-check, .copy[data-state="copied"] .i-copy { display: none; }
+.copy[data-state="copied"] .i-check { display: block; }
+/* The icon has no words, so the result is said in a small label above it. */
+.copy-tip { position: absolute; right: 0; bottom: calc(100% + 8px); padding: 6px 12px; border-radius: 10px; background: var(--text); color: var(--bg); font-size: 13px; font-weight: 500; white-space: nowrap; pointer-events: none; }
 
 /* Cards: a lighter grey than the page, rounded, with space between them instead of hairlines */
 .cells { display: flex; flex-wrap: wrap; gap: 12px; }

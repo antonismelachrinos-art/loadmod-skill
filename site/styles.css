@@ -68,9 +68,9 @@ h2 { font-size: clamp(34px, 4.6vw, 64px); line-height: 1.04; letter-spacing: -0.
 @media (max-height: 500px) { .site-header { position: static; } }
 @media print { .site-header { position: static; } }
 .wordmark { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 500; font-size: 30px; letter-spacing: -0.035em; text-decoration: none; }
-/* The mark's drawing starts 11% inside its box, so it is pulled left to line its dot up with the text below. */
-.wordmark .mark { flex: none; width: 46px; height: 46px; margin-left: -5px; }
-@media (max-width: 480px) { .site-header { padding-top: 14px; padding-bottom: 14px; } .wordmark { font-size: 26px; gap: 10px; } .wordmark .mark { width: 40px; height: 40px; margin-left: -4px; } }
+/* The mark's drawing starts 9% inside its box, so it is pulled left to line its dot up with the text below. */
+.wordmark .mark { flex: none; width: 46px; height: 46px; margin-left: -4px; }
+@media (max-width: 480px) { .site-header { padding-top: 14px; padding-bottom: 14px; } .wordmark { font-size: 26px; gap: 10px; } .wordmark .mark { width: 40px; height: 40px; margin-left: -3.5px; } }
 /* 36px tall to the eye, 44px to the finger. */
 .site-header .pill-link { position: relative; min-height: 36px; padding: 0 16px; font-size: 14px; }
 .site-header .pill-link::after { content: ""; position: absolute; inset: -5px; }

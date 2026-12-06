@@ -64,9 +64,12 @@ def main() -> int:
         for decl in re.findall(r'(transition|animation)(?:-duration)?\s*:\s*([^;}{]+)', line):
             has_motion = True
             prop, value = decl
-            for t in re.findall(r'(\d*\.?\d+m?s)\b', value):
-                if to_ms(t) > limit:
-                    problems.append((line_no, f'{prop} duration {t} is over {limit:g} ms'))
+            # In the shorthand the first time is the duration and a second one is the delay,
+            # so only the first time in each comma-separated part is checked.
+            for part in re.split(r',(?![^(]*\))', value):
+                times = re.findall(r'(\d*\.?\d+m?s)\b', part)
+                if times and to_ms(times[0]) > limit:
+                    problems.append((line_no, f'{prop} duration {times[0]} is over {limit:g} ms'))
             if prop == 'transition':
                 for part in value.split(','):
                     name = part.strip().split(' ')[0]

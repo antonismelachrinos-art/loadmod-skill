@@ -50,4 +50,23 @@
       e.preventDefault();
     });
   });
+  // Fade sections in as they scroll into view. Content stays visible if motion is reduced,
+  // if IntersectionObserver is missing, or if this script fails before this point.
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce && 'IntersectionObserver' in window) {
+    var items = Array.prototype.slice.call(document.querySelectorAll('.section .wrap > *, .install .wrap > *, .site-footer'));
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add('is-in'); observer.unobserve(entry.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) {
+      var box = el.getBoundingClientRect();
+      el.classList.add('reveal');
+      if (box.top < window.innerHeight) el.classList.add('is-in'); else observer.observe(el);
+    });
+    document.documentElement.classList.add('js-reveal');
+    // Anything reached by a jump (find in page, a link to #install) shows at once.
+    window.addEventListener('hashchange', function () { items.forEach(function (el) { el.classList.add('is-in'); }); });
+  }
 })();

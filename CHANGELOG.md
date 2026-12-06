@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `motion_lint.py` counted animation and transition delays as durations, and split easing functions such as `cubic-bezier()` at their commas. It now checks only the duration of each part. Found while adding motion to loadmod.com.
+
 ## 1.0.0 — 2026-12
 
 First public release.

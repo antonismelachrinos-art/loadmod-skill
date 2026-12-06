@@ -75,6 +75,28 @@ Or just ask in plain language. The skill picks the command. In assistants withou
 
 The principles in full are in [`PRINCIPLES.md`](skills/loadmod/PRINCIPLES.md).
 
+## What it stands on
+
+Every command applies Don Norman's design principles. Each one also draws on the work that defines its part of the job:
+
+| Command | Draws on |
+|---|---|
+| `frame` | Jobs to be done; ISO 9241-210; the Double Diamond; Cooper, *About Face* |
+| `flow` | Norman's stages of action; Shneiderman's golden rules; Hick's and Tesler's laws |
+| `map` | Rosenfeld, Morville and Arango, *Information Architecture*; McGovern, *Top Tasks* |
+| `screen` | Garrett, *The Elements of User Experience*; Krug, *Don't Make Me Think* |
+| `states` | Nielsen's heuristics; response-time limits (Miller, Nielsen) |
+| `words`, `copy` | Redish, *Letting Go of the Words*; Podmajersky, *Strategic Writing for UX* |
+| `layout` | Gestalt grouping; Fitts's law; Müller-Brockmann, *Grid Systems* |
+| `component` | Frost, *Atomic Design*; Apple HIG and Material Design; WAI-ARIA |
+| `look` | Lidwell, Holden and Butler, *Universal Principles of Design*; Bringhurst |
+| `motion` | Saffer, *Microinteractions* |
+| `access` | WCAG 2.2; Microsoft Inclusive Design |
+| `page` | Krug; EU consent law |
+| `critique` | Heuristic evaluation; severity ratings; the cognitive walkthrough |
+
+It takes their ideas, not their text. No book is reproduced, and no author has endorsed Loadmod. The full list, with what each command takes from each source, is in [`RESEARCH.md`](RESEARCH.md#literature-each-command-draws-on).
+
 ## Before and after
 
 One critique request, answered with Loadmod and without it, both unedited from the blind tests. The Loadmod reply is the best of three runs. Both found the real problem. The difference is what you can act on.

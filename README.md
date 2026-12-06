@@ -13,13 +13,13 @@ A UX and UI skill for AI assistants. It makes the assistant frame the problem, m
 Any assistant that reads Agent Skills (Claude Code, Cursor, Codex and many more):
 
 ```bash
-npx skills add antonismelachrinos-art/loadmod-skill
+npx skills add loadmod/loadmod
 ```
 
 Claude Code, as a plugin with updates:
 
 ```text
-/plugin marketplace add antonismelachrinos-art/loadmod-skill
+/plugin marketplace add loadmod/loadmod
 /plugin install loadmod@loadmod
 ```
 

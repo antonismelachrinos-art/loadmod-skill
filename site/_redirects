@@ -1,0 +1,7 @@
+# Old kit catalog (until December 2026) → the new single page
+/kits/*        /            301
+/bundles/*     /            301
+/downloads/*   /            301
+/thank-you     /            301
+/license       /            301
+/legal         /privacy     301

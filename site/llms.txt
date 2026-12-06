@@ -1,0 +1,18 @@
+# Loadmod
+
+> Loadmod is a free, MIT-licensed UX and UI design skill for AI assistants (Claude Code, Cursor, Codex and others that read Agent Skills). Its fifteen commands make the assistant frame the problem, map the flow, cover every state and get the interface right before anything is decorated, without inventing facts. Made by Antonis Melachrinos.
+
+Install: `npx skills add antonismelachrinos-art/loadmod-skill`
+Claude Code plugin: `/plugin marketplace add antonismelachrinos-art/loadmod-skill`, then `/plugin install loadmod@loadmod`
+
+## Docs
+
+- [README](https://github.com/antonismelachrinos-art/loadmod-skill/blob/main/README.md): install, the fifteen commands, how it was tested
+- [SKILL.md](https://github.com/antonismelachrinos-art/loadmod-skill/blob/main/skills/loadmod/SKILL.md): the skill itself
+- [PRINCIPLES.md](https://github.com/antonismelachrinos-art/loadmod-skill/blob/main/skills/loadmod/PRINCIPLES.md): what UX and UI are, and the principles every command follows
+- [RESEARCH.md](https://github.com/antonismelachrinos-art/loadmod-skill/blob/main/RESEARCH.md): test method, results and limits
+
+## Optional
+
+- [Privacy](https://loadmod.com/privacy)
+- [Report a mistake](https://github.com/antonismelachrinos-art/loadmod-skill/issues/new/choose)

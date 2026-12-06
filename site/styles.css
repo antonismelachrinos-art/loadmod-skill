@@ -115,6 +115,8 @@ h1 { font-size: clamp(48px, 7.2vw, 112px); line-height: 0.98; letter-spacing: -0
 
 /* Point of view */
 .pov .cell { display: flex; flex-direction: column; gap: 24px; flex-basis: 340px; }
+/* The two tall cards end in a soft light rising from the bottom edge, so the lower half is not a flat block. */
+.pov .cell { overflow: hidden; background: url("/noise.png"), radial-gradient(ellipse 85% 48% at 50% 100%, rgba(255,255,255,0.085) 0%, rgba(255,255,255,0.06) 22%, rgba(255,255,255,0.036) 45%, rgba(255,255,255,0.016) 68%, rgba(255,255,255,0.004) 87%, rgba(255,255,255,0) 100%), var(--surface); }
 .pov-head { display: flex; align-items: center; justify-content: space-between; }
 .definition { font-family: var(--display); font-weight: 300; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.35; }
 .asks { margin: 0; padding: 0; list-style: none; color: var(--muted); }

@@ -75,27 +75,28 @@ Or just ask in plain language. The skill picks the command. In assistants withou
 
 The principles in full are in [`PRINCIPLES.md`](skills/loadmod/PRINCIPLES.md).
 
-## What it stands on
+## How it thinks
 
-Every command applies Don Norman's design principles. Each one also draws on the work that defines its part of the job:
+Every command works through the questions a careful designer asks, in the order that matters.
 
-| Command | Draws on |
-|---|---|
-| `frame` | Jobs to be done; ISO 9241-210; the Double Diamond; Cooper, *About Face* |
-| `flow` | Norman's stages of action; Shneiderman's golden rules; Hick's and Tesler's laws |
-| `map` | Rosenfeld, Morville and Arango, *Information Architecture*; McGovern, *Top Tasks* |
-| `screen` | Garrett, *The Elements of User Experience*; Krug, *Don't Make Me Think* |
-| `states` | Nielsen's heuristics; response-time limits (Miller, Nielsen) |
-| `words`, `copy` | Redish, *Letting Go of the Words*; Podmajersky, *Strategic Writing for UX* |
-| `layout` | Gestalt grouping; Fitts's law; Müller-Brockmann, *Grid Systems* |
-| `component` | Frost, *Atomic Design*; Apple HIG and Material Design; WAI-ARIA |
-| `look` | Lidwell, Holden and Butler, *Universal Principles of Design*; Bringhurst |
-| `motion` | Saffer, *Microinteractions* |
-| `access` | WCAG 2.2; Microsoft Inclusive Design |
-| `page` | Krug; EU consent law |
-| `critique` | Heuristic evaluation; severity ratings; the cognitive walkthrough |
+**UX, the machine's thinking**
 
-It takes their ideas, not their text. No book is reproduced, and no author has endorsed Loadmod. The full list, with what each command takes from each source, is in [`RESEARCH.md`](RESEARCH.md#literature-each-command-draws-on).
+- What is being decided, for whom, and how will we know it worked?
+- What happens at every step, and when a step fails?
+- What does the person see when it is empty, loading, wrong or done?
+- Is it organised around what people come to do?
+
+**UI, the membrane**
+
+- What is the one thing to do on this screen?
+- Does the hierarchy follow priority, on a grid, before any decoration?
+- Can everyone read it and reach it?
+- Does this motion help someone understand, decide or trust?
+
+**Across both**
+
+- Does each side understand the other: the person what the machine is doing, the machine what the person meant?
+- Is anything here invented, or harmful to the people who will use it?
 
 ## Before and after
 

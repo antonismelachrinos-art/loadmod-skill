@@ -27,7 +27,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+/* Links to a section, and keyboard focus, stop below the sticky header instead of under it. */
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 104px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
 a { color: var(--text); text-underline-offset: 3px; }
@@ -35,7 +36,7 @@ a:hover { color: var(--text-2); }
 :focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-radius: 4px; }
 code { font-family: var(--mono); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.skip { position: absolute; left: 12px; top: -60px; padding: 10px 16px; background: var(--text); color: var(--bg); border-radius: 999px; z-index: 10; }
+.skip { position: absolute; left: 12px; top: -60px; padding: 10px 16px; background: var(--text); color: var(--bg); border-radius: 999px; z-index: 30; }
 .skip:focus { top: 12px; }
 
 .wrap { max-width: 1240px; margin: 0 auto; }
@@ -60,7 +61,12 @@ h2 { font-size: clamp(34px, 4.6vw, 64px); line-height: 1.04; letter-spacing: -0.
 
 /* Header */
 /* The header shares the content column's edges. The logo is the larger of its two items; the GitHub link is a quieter, smaller pill. */
-.site-header { display: flex; justify-content: space-between; align-items: center; padding: 20px max(var(--pad-x), calc((100% - 1240px) / 2)); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 20px max(var(--pad-x), calc((100% - 1240px) / 2)); border-bottom: 1px solid var(--line); background: var(--bg); }
+/* The header stays on screen while the page scrolls. Where the browser can blur, the page shows through it faintly. */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .site-header { background: rgba(19,18,17,0.78); -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); } }
+/* On a phone held sideways a fixed bar would take a fifth of the screen, so it scrolls away there. Nor does it print on every page. */
+@media (max-height: 500px) { .site-header { position: static; } }
+@media print { .site-header { position: static; } }
 .wordmark { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 500; font-size: 30px; letter-spacing: -0.035em; text-decoration: none; }
 /* The mark's drawing starts 11% inside its box, so it is pulled left to line its dot up with the text below. */
 .wordmark .mark { flex: none; width: 46px; height: 46px; margin-left: -5px; }

@@ -156,10 +156,18 @@ h1 { font-size: clamp(48px, 7.2vw, 112px); line-height: 0.98; letter-spacing: -0
 .featured .cell { display: flex; flex-direction: column; gap: 16px; flex-basis: 300px; padding: 32px; }
 .cmd-name { margin: 0; font-family: var(--mono); font-size: 20px; }
 .example { display: block; font-size: 13px; line-height: 1.6; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; overflow-wrap: anywhere; }
-.groups { display: flex; flex-wrap: wrap; gap: 12px; }
+.groups { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; }
 .group { flex: 1 1 320px; background: var(--surface); border-radius: var(--radius); padding: 28px 28px 16px; }
-.group summary { min-height: 44px; cursor: pointer; list-style-position: inside; font-size: 19px; font-weight: 500; padding-bottom: 12px; }
-.group summary span { color: var(--quiet); font-weight: 400; }
+/* Disclosure rows: the browser's triangle is replaced by one chevron in a small disc on the right, which turns when the row is open. */
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.chev { flex: none; box-sizing: border-box; width: 32px; height: 32px; padding: 8px; border-radius: 50%; background: var(--surface-2); color: var(--muted); }
+summary:hover .chev { background: var(--line-strong); color: var(--text); }
+details[open] > summary .chev { transform: rotate(180deg); }
+@media (prefers-reduced-motion: no-preference) { .chev { transition: transform 200ms ease-out, background-color 150ms ease-out; } }
+.group summary { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; align-items: start; min-height: 44px; cursor: pointer; font-size: 19px; font-weight: 500; line-height: 1.35; padding-bottom: 16px; }
+.group summary span { display: block; grid-column: 1; margin-top: 2px; font-size: 16px; color: var(--quiet); font-weight: 400; }
+.group summary .chev { grid-column: 2; grid-row: 1 / span 2; }
 .group dl { margin: 0; }
 .group dl div { padding: 14px 0; border-top: 1px solid var(--line); }
 .group dt { font-family: var(--mono); font-size: 15px; }
@@ -191,7 +199,7 @@ h1 { font-size: clamp(48px, 7.2vw, 112px); line-height: 0.98; letter-spacing: -0
 .faq { background: var(--surface); border-radius: var(--radius); padding: 8px clamp(20px, 3vw, 40px); }
 .faq details { padding: 8px 0; }
 .faq details + details { border-top: 1px solid var(--line); }
-.faq summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: 20px; }
+.faq summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer; font-size: 20px; }
 .faq details p { margin: 0 0 20px; color: var(--muted); }
 .faq code { color: var(--text); }
 

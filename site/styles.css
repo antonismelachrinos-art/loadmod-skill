@@ -1,8 +1,8 @@
-@font-face { font-family: "Inter Display"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/inter-display-300.woff") format("woff"); }
-@font-face { font-family: "Inter"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/inter-400.woff") format("woff"); }
-@font-face { font-family: "Inter"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/inter-500.woff") format("woff"); }
-@font-face { font-family: "Inter"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/inter-600.woff") format("woff"); }
-@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/jetbrains-mono-400.woff") format("woff"); }
+@font-face { font-family: "Inter Display"; font-weight: 300; font-style: normal; font-display: swap; src: url("/fonts/inter-display-300.woff2") format("woff2"), url("/fonts/inter-display-300.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/inter-400.woff2") format("woff2"), url("/fonts/inter-400.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-style: normal; font-display: swap; src: url("/fonts/inter-500.woff2") format("woff2"), url("/fonts/inter-500.woff") format("woff"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/inter-600.woff2") format("woff2"), url("/fonts/inter-600.woff") format("woff"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/jetbrains-mono-400.woff2") format("woff2"), url("/fonts/jetbrains-mono-400.woff") format("woff"); }
 
 :root {
   --bg: #000000;

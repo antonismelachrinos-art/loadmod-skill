@@ -5,7 +5,8 @@
 
 Checks the skill against the Agent Skills specification, checks that every file
 the skill points to exists, runs the bundled scripts on known inputs, checks the
-test cases in evals/, and checks that the plugin manifests agree with the skill.
+test cases in evals/, checks that the plugin manifests agree with the skill, and
+checks that site/loadmod.zip matches the skill.
 Needs Python 3.9 or later and nothing else. Exits 1 if anything fails.
 """
 import json
@@ -143,6 +144,12 @@ def check_manifests(fm):
         fail(f'CHANGELOG.md has no entry for {version}')
 
 
+def check_zip():
+    r = subprocess.run([sys.executable, str(ROOT / 'tools' / 'build_zip.py'), '--check'], capture_output=True, text=True)
+    if r.returncode != 0:
+        fail(r.stdout.strip() or r.stderr.strip())
+
+
 def main():
     fm, body = check_spec()
     check_paths()
@@ -150,12 +157,13 @@ def main():
     check_scripts()
     n = check_evals()
     check_manifests(fm)
+    check_zip()
     if problems:
         print(f'{len(problems)} problem(s):')
         for p in problems:
             print(' -', p)
         return 1
-    print(f'All checks passed: {len(commands)} commands, {n} test cases, scripts, manifests.')
+    print(f'All checks passed: {len(commands)} commands, {n} test cases, scripts, manifests, download zip.')
     return 0
 
 

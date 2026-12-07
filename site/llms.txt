@@ -4,6 +4,8 @@
 
 Install: `npx skills add loadmod/loadmod`
 Claude Code plugin: `/plugin marketplace add loadmod/loadmod`, then `/plugin install loadmod@loadmod`
+Claude and ChatGPT (upload): https://loadmod.com/loadmod.zip
+Every assistant, step by step: https://loadmod.com/install
 
 ## Docs
 

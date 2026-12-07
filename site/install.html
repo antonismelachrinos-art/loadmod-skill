@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Loadmod in Claude, ChatGPT, Codex, Grok Build, Copilot and more</title>
+<meta name="description" content="Step-by-step install of the free Loadmod UX and UI skill in Claude, ChatGPT, Claude Code, Codex, Grok Build (Cursor), GitHub Copilot, Gemini CLI and other assistants.">
+<link rel="canonical" href="https://loadmod.com/install">
+<meta name="theme-color" content="#131211">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="preload" href="/fonts/inter-display-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loadmod.com/install">
+<meta property="og:site_name" content="Loadmod">
+<meta property="og:title" content="Install Loadmod in the assistant you use">
+<meta property="og:description" content="One command for coding assistants, one upload for Claude and ChatGPT. Every route, step by step.">
+<meta property="og:image" content="https://loadmod.com/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="visually-hidden" aria-live="polite" id="announce"></p>
+
+<header class="site-header">
+<a class="wordmark" href="/" aria-label="Loadmod home"><svg class="mark" viewBox="0 0 48 48" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="11.75" cy="24" r="7.5" fill="currentColor"/><path d="M24 9V39" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><rect x="30" y="16.5" width="13" height="15" rx="3.5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><span>loadmod</span></a>
+<nav class="site-nav" aria-label="Main"><a class="nav-link" href="/install" aria-current="page">Install</a><a class="pill-link" href="https://github.com/loadmod/loadmod">GitHub</a></nav>
+</header>
+
+<main id="main" class="doc">
+
+<section class="doc-hero" aria-labelledby="page-title">
+<div class="wrap">
+<p class="label">Install · steps checked 7 December 2026</p>
+<h1 id="page-title">Install Loadmod in the assistant you use</h1>
+<p class="lead">Loadmod is one folder: a <code>SKILL.md</code> and the files it points to. Every assistant that reads Agent Skills loads it the same way. Find yours below.</p>
+<nav class="jump" aria-label="On this page">
+<a href="#one-command">One command</a>
+<a href="#claude">Claude</a>
+<a href="#chatgpt">ChatGPT</a>
+<a href="#claude-code">Claude Code</a>
+<a href="#codex">Codex</a>
+<a href="#grok-build">Grok Build (Cursor)</a>
+<a href="#copilot">GitHub Copilot</a>
+<a href="#gemini">Gemini CLI</a>
+<a href="#others">Other tools</a>
+<a href="#by-hand">By hand</a>
+<a href="#update">Update or remove</a>
+</nav>
+</div>
+</section>
+
+<section class="doc-section" id="one-command" aria-labelledby="one-command-title">
+<div class="wrap">
+<p class="label">Coding assistants</p>
+<h2 id="one-command-title">One command for most coding assistants</h2>
+<div class="tool">
+<div class="command"><code id="cmd-any">npx skills add loadmod/loadmod</code><button class="copy" type="button" data-copy="cmd-any" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<ol class="steps">
+<li>Run it in a terminal. It needs Node.js, which brings <code>npx</code>.</li>
+<li>The first time, npm asks <q>Need to install the following packages: skills… Ok to proceed?</q> Type <kbd>y</kbd> and press Enter. Any other answer stops it with <q>canceled</q>.</li>
+<li>Pick your assistants from the list it shows, then choose this project or all projects (global).</li>
+</ol>
+<p class="note">To skip the questions, name the assistant and install for all projects, for example <code>npx skills add loadmod/loadmod -a claude-code -g</code>. The id for each assistant is in its card below.</p>
+<p class="note">The <code>skills</code> tool sends anonymous usage data to skills.sh. Set <code>DISABLE_TELEMETRY=1</code> to turn it off. <a href="/privacy">What it sends</a>.</p>
+</div>
+</div>
+</section>
+
+<section class="doc-section" aria-labelledby="chat-title">
+<div class="wrap">
+<p class="label">Chat apps</p>
+<h2 id="chat-title">Chat apps install by upload</h2>
+<p class="lead">Download the skill as one file, then upload it in the app’s settings.</p>
+<div class="download-row"><a class="download" href="/loadmod.zip" download>Download loadmod.zip</a><span class="note">69 files, about 100 KB. One folder, <code>loadmod</code>, with <code>SKILL.md</code> inside.</span></div>
+<div class="tools">
+<article class="tool" id="claude" aria-labelledby="claude-title">
+<h3 id="claude-title">Claude</h3>
+<p class="meta">claude.ai · Free, Pro, Max, Team and Enterprise</p>
+<ol class="steps">
+<li>In Settings › Capabilities, turn on <b>Code execution and file creation</b>. Newer layouts call it <b>Create and edit files</b>.</li>
+<li>Go to Customize › Skills, click <b>+</b>, then <b>Create skill</b>, then <b>Upload a skill</b>.</li>
+<li>Choose <code>loadmod.zip</code>.</li>
+<li>Check that the switch next to Loadmod is on.</li>
+</ol>
+<p class="note">Claude uses it when a request fits. To be sure, name it: <q>Use Loadmod to critique this screen.</q></p>
+<p class="note">Team and Enterprise: an owner turns on Skills in Organization settings › Plugins &amp; skills, and can upload it once for everyone. Skills an owner adds there also load in Claude Code for people who sign in with their Claude account.</p>
+<a class="doc-link" href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude’s help page</a>
+</article>
+<article class="tool" id="chatgpt" aria-labelledby="chatgpt-title">
+<h3 id="chatgpt-title">ChatGPT</h3>
+<p class="meta">Business, Enterprise, Healthcare and Edu workspaces</p>
+<ol class="steps">
+<li>In the sidebar, open <b>Plugins</b>, then the <b>Skills</b> tab.</li>
+<li>Select <b>Create</b>, then <b>Upload from your computer</b>.</li>
+<li>Choose <code>loadmod.zip</code>.</li>
+</ol>
+<p class="note">ChatGPT uses it when a request fits. In the desktop app you can also type <kbd>@</kbd> and pick Loadmod.</p>
+<p class="note">If you can’t see the Skills tab, your plan or your workspace admin has not turned on skill uploads.</p>
+<a class="doc-link" href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">ChatGPT’s help page</a>
+</article>
+</div>
+</div>
+</section>
+
+<section class="doc-section" aria-labelledby="code-title">
+<div class="wrap">
+<p class="label">Coding assistants, one by one</p>
+<h2 id="code-title">Each tool’s own way</h2>
+<div class="tools">
+<article class="tool" id="claude-code" aria-labelledby="cc-title">
+<h3 id="cc-title">Claude Code</h3>
+<p class="meta">As a plugin, which updates with the repository</p>
+<div class="command long"><code id="cmd-cc-a">/plugin marketplace add loadmod/loadmod</code><button class="copy" type="button" data-copy="cmd-cc-a" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<p class="then">then</p>
+<div class="command long"><code id="cmd-cc-b">/plugin install loadmod@loadmod</code><button class="copy" type="button" data-copy="cmd-cc-b" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<p class="note">Or with the one command: <code class="nw">-a claude-code</code>. By hand: the folder goes in <code class="path">~/.claude/skills/</code>.</p>
+<p class="note">Use it: <code>/loadmod critique</code> on a screenshot, or <code>/loadmod init</code> in a project.</p>
+<a class="doc-link" href="https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview">Claude’s skills docs</a>
+</article>
+<article class="tool" id="codex" aria-labelledby="codex-title">
+<h3 id="codex-title">Codex</h3>
+<p class="meta">CLI and IDE extension</p>
+<div class="command long"><code id="cmd-codex">npx skills add loadmod/loadmod <span class="nw">-a</span> codex <span class="nw">-g</span></code><button class="copy" type="button" data-copy="cmd-codex" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<p class="note">By hand: the folder goes in <code class="path">~/.agents/skills/</code> for all projects, or in <code>.agents/skills/</code> inside a repository.</p>
+<p class="note">Use it: type <kbd>$</kbd> and pick <code>loadmod</code>, or run <code>/skills</code>. If it doesn’t show, restart Codex.</p>
+<a class="doc-link" href="https://learn.chatgpt.com/docs/build-skills">OpenAI’s skills docs</a>
+</article>
+<article class="tool" id="grok-build" aria-labelledby="grok-title">
+<h3 id="grok-title">Grok Build, formerly Cursor</h3>
+<p class="meta">The desktop app</p>
+<div class="command long"><code id="cmd-grok">npx skills add loadmod/loadmod <span class="nw">-a</span> cursor <span class="nw">-g</span></code><button class="copy" type="button" data-copy="cmd-grok" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<p class="note">By hand: the folder goes in <code class="path">~/.cursor/skills/</code> or <code class="path">~/.agents/skills/</code>. It also reads <code class="path">~/.claude/skills/</code>, so a Claude Code install already counts.</p>
+<p class="note">Use it: type <code>/loadmod</code> in the agent chat.</p>
+<a class="doc-link" href="https://cursor.com/docs/skills">Grok Build’s skills docs</a>
+</article>
+<article class="tool" id="copilot" aria-labelledby="copilot-title">
+<h3 id="copilot-title">GitHub Copilot</h3>
+<p class="meta">VS Code agent mode and Copilot CLI</p>
+<div class="command long"><code id="cmd-copilot">npx skills add loadmod/loadmod <span class="nw">-a</span> github-copilot <span class="nw">-g</span></code><button class="copy" type="button" data-copy="cmd-copilot" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<p class="note">By hand: the folder goes in <code class="path">~/.copilot/skills/</code> for you, or in <code>.github/skills/</code> for everyone working on a repository.</p>
+<p class="note">Check it: type <code>/skills</code> in the VS Code chat, or run <code>copilot skill list</code>. Copilot loads it when a request fits.</p>
+<a class="doc-link" href="https://code.visualstudio.com/docs/agent-customization/agent-skills">VS Code’s skills docs</a>
+</article>
+<article class="tool" id="gemini" aria-labelledby="gemini-title">
+<h3 id="gemini-title">Gemini CLI</h3>
+<p class="meta">Its own installer, from GitHub</p>
+<div class="command long"><code id="cmd-gemini">gemini skills install https://github.com/loadmod/loadmod.git <span class="nw">--path</span> skills/loadmod</code><button class="copy" type="button" data-copy="cmd-gemini" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<p class="note">Or with the one command: <code class="nw">-a gemini-cli</code>. By hand: the folder goes in <code class="path">~/.gemini/skills/</code> or <code class="path">~/.agents/skills/</code>.</p>
+<p class="note">Check it: <code>/skills list</code> in a session. Gemini may ask before it uses a skill the first time.</p>
+<a class="doc-link" href="https://geminicli.com/docs/cli/skills/">Gemini CLI’s skills docs</a>
+</article>
+</div>
+</div>
+</section>
+
+<section class="doc-section" id="others" aria-labelledby="others-title">
+<div class="wrap">
+<p class="label">Other tools</p>
+<h2 id="others-title">Other assistants that read Agent Skills</h2>
+<p class="lead">Use the one command with the tool’s id, or put the folder in its skills folder by hand. Ids and folders as the <code>skills</code> tool lists them.</p>
+<div class="table-wrap" role="region" aria-labelledby="others-title" tabindex="0">
+<table class="agents">
+<thead><tr><th scope="col">Tool</th><th scope="col">Id for <code>-a</code></th><th scope="col">Folder for all projects</th></tr></thead>
+<tbody>
+<tr><th scope="row">Windsurf</th><td data-label="Id"><code>windsurf</code></td><td data-label="Folder"><code>~/.codeium/windsurf/skills/</code></td></tr>
+<tr><th scope="row">OpenCode</th><td data-label="Id"><code>opencode</code></td><td data-label="Folder"><code>~/.config/opencode/skills/</code></td></tr>
+<tr><th scope="row">Antigravity</th><td data-label="Id"><code>antigravity</code></td><td data-label="Folder"><code>~/.gemini/antigravity/skills/</code></td></tr>
+<tr><th scope="row">Cline</th><td data-label="Id"><code>cline</code></td><td data-label="Folder"><code>~/.agents/skills/</code></td></tr>
+<tr><th scope="row">Roo Code</th><td data-label="Id"><code>roo</code></td><td data-label="Folder"><code>~/.roo/skills/</code></td></tr>
+<tr><th scope="row">Kiro CLI</th><td data-label="Id"><code>kiro-cli</code></td><td data-label="Folder"><code>~/.kiro/skills/</code></td></tr>
+<tr><th scope="row">Goose</th><td data-label="Id"><code>goose</code></td><td data-label="Folder"><code>~/.config/goose/skills/</code></td></tr>
+<tr><th scope="row">Amp</th><td data-label="Id"><code>amp</code></td><td data-label="Folder"><code>~/.config/agents/skills/</code></td></tr>
+<tr><th scope="row">Junie</th><td data-label="Id"><code>junie</code></td><td data-label="Folder"><code>~/.junie/skills/</code></td></tr>
+<tr><th scope="row">Continue</th><td data-label="Id"><code>continue</code></td><td data-label="Folder"><code>~/.continue/skills/</code></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="doc-section" id="by-hand" aria-labelledby="hand-title">
+<div class="wrap">
+<p class="label">By hand</p>
+<h2 id="hand-title">Any assistant, by hand</h2>
+<div class="tool">
+<ol class="steps">
+<li><a class="text-link" href="/loadmod.zip" download>Download loadmod.zip</a> and unzip it.</li>
+<li>Move the <code>loadmod</code> folder into your assistant’s skills folder. Keep the folder’s name, with <code>SKILL.md</code> directly inside.</li>
+<li>Start a new session so the assistant sees it.</li>
+</ol>
+<p class="note">One folder covers most tools: <code class="path">~/.agents/skills/</code> is read by Codex, Grok Build, Gemini CLI and GitHub Copilot. Claude Code reads <code class="path">~/.claude/skills/</code>.</p>
+</div>
+<h3 class="sub-title">If your assistant has no skills feature</h3>
+<p class="body">Add <code>SKILL.md</code> and <code>PRINCIPLES.md</code> from the zip to a project or custom assistant as its instructions. The commands will work in part: the scripts that measure contrast and reading level won’t run, and the assistant won’t open the other files on its own.</p>
+</div>
+</section>
+
+<section class="doc-section" id="update" aria-labelledby="update-title">
+<div class="wrap">
+<p class="label">Later</p>
+<h2 id="update-title">Update or remove</h2>
+<div class="tools">
+<div class="tool">
+<h3>Installed with the command</h3>
+<div class="command"><code id="cmd-update">npx skills update loadmod</code><button class="copy" type="button" data-copy="cmd-update" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+<div class="command"><code id="cmd-remove">npx skills remove loadmod</code><button class="copy" type="button" data-copy="cmd-remove" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+</div>
+<div class="tool">
+<h3>Everywhere else</h3>
+<ul class="steps">
+<li>Claude Code plugin: open <code>/plugin</code>.</li>
+<li>Claude and ChatGPT: delete the old skill, then upload the new <code>loadmod.zip</code>.</li>
+<li>By hand: replace the <code>loadmod</code> folder.</li>
+</ul>
+</div>
+</div>
+<p class="body">Something didn’t work? <a href="https://github.com/loadmod/loadmod/issues/new/choose">Tell us</a>, with the assistant and the step.</p>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<span>Loadmod</span>
+<span>MIT licence</span>
+<a href="/">Home</a>
+<a href="https://github.com/loadmod/loadmod">GitHub</a>
+<a href="https://github.com/loadmod/loadmod/issues/new/choose">Report a mistake</a>
+<a href="/privacy">Privacy</a>
+</div>
+</footer>
+</body>
+</html>

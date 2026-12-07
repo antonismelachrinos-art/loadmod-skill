@@ -148,6 +148,9 @@ def check_zip():
     r = subprocess.run([sys.executable, str(ROOT / 'tools' / 'build_zip.py'), '--check'], capture_output=True, text=True)
     if r.returncode != 0:
         fail(r.stdout.strip() or r.stderr.strip())
+    r = subprocess.run([sys.executable, str(ROOT / 'tools' / 'test_build_zip.py')], capture_output=True, text=True)
+    if r.returncode != 0:
+        fail('tools/test_build_zip.py failed:\n' + (r.stderr.strip() or r.stdout.strip()))
 
 
 def main():

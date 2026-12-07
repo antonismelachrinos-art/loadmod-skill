@@ -66,4 +66,4 @@ When the person writes `--teach`, says they are learning, or asks why, add the r
 - `references/failures/` — mistakes from blind tests, one file per command and one for all
 - `references/research.md` — the research and test results behind the skill
 - `evals/` — test cases for people developing this skill. Never open them while answering a request.
-- `scripts/` — `contrast.py` (WCAG contrast), `readability.py` (reading level), `copy_lengths.py` (titles, meta, store fields), `motion_lint.py` (motion CSS), `screenshot.mjs` (render a page)
+- `scripts/` — `contrast.py` (WCAG contrast), `readability.py` (reading level for English, sentence lengths for other languages), `copy_lengths.py` (titles, meta, store fields), `motion_lint.py` (motion CSS), `screenshot.mjs` (render a page)

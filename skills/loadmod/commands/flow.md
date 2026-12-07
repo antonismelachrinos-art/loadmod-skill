@@ -15,7 +15,7 @@ The product context file comes first; see `SKILL.md`.
 
 The user and their goal, the ways in (in-app, notification, email link), what the system already knows at the start, the business rules that create branches, and what counts as done.
 
-Work with the rules you were given. When a rule is missing, choose the most likely one, mark it "(assumed)" and carry on. Never state a rule you added, such as a grace period or a limit, as if it were given. A made-up rule becomes a branch somebody builds.
+Work with the rules you were given. When a rule is missing, the flow still needs its branch: add the branch, mark the rule "(assumed)" and carry on. Leave its value open. A deadline, limit, fee or grace period that was not supplied goes in [brackets] as a slot, such as "[cut-off for changes, to confirm]", with who could settle it. Never choose a plausible number, and never state a rule you added as if it were given. A made-up rule becomes a branch somebody builds, and a made-up value becomes a specification.
 
 ## Method
 
@@ -52,7 +52,7 @@ Check these yourself. Fix what fails. They do not appear in the reply.
 - Every branch ends in a named step or end state, and the diagram agrees with the tables.
 - Every failure says what the user can do next and whether their input is kept.
 - Back and cancel are covered for every step, or by one stated rule.
-- No added rule is stated as fact.
+- No added rule is stated as fact, and none carries a value you chose: its value is a [slot].
 - No step asks for something the system already knows.
 
 ## Slop to cut

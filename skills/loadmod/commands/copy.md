@@ -38,7 +38,7 @@ Use search terms the team supplies, from their own search data or keyword tools.
 | Email subject line | about 40–50 characters | Phones show less; the first words do the work |
 | Button | as short as the action allows | Check the team's own limit |
 
-9. **Check reading level** for body copy with `python3 scripts/readability.py --target 8 "text"`: about grade 6 for the general public, 8 to 10 for professional audiences.
+9. **Check reading level** for body copy with `python3 scripts/readability.py --target 8 "text"`: about grade 6 for the general public, 8 to 10 for professional audiences. The grade is for English only: for any other language add `--lang` with its code, read the sentence lengths it gives, and quote no grade.
 10. **Give variants to test** only where the choice is real, at most two per element, each with what it tests (outcome against speed, plain against specific).
 
 ## Norman's principles as working tools

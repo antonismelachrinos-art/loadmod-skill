@@ -36,7 +36,7 @@ Rules for each kind of copy:
 - **Empty states** say what will appear here and how to make that happen.
 - **Confirmations** state the specific result with its specifics: the date, the amount, the name.
 - **Numbers and dates** are written out with their units.
-- **Plain language** throughout: short sentences, common words, one idea per sentence. For a message or a screen of copy, check the reading level with `python3 scripts/readability.py --target 6 "text"`. Aim for grade 6 or lower for the general public, about 10 for professional tools and about 12 for technical audiences. If you cannot run code, keep sentences under about 15 words.
+- **Plain language** throughout: short sentences, common words, one idea per sentence. For a message or a screen of copy, check the reading level with `python3 scripts/readability.py --target 6 "text"`. Aim for grade 6 or lower for the general public, about 10 for professional tools and about 12 for technical audiences. The grade is for English only. For copy in any other language add `--lang` with its code, such as `--lang el`: the script then gives sentence lengths and no grade, and you check plain language by reading it: one idea per sentence, everyday words, nothing that needs a second reading. Never quote a grade for copy that is not English. If you cannot run code, keep sentences under about 15 words.
 - **Copy that works without the visuals.** A label, a link or a status message has to make sense when read aloud on its own, because that is how a screen reader delivers it.
 
 When the brand voice is playful, keep the play out of the part that carries the facts. A joke about a failed payment at the user's expense costs more than it earns.
@@ -69,7 +69,7 @@ Check these yourself. Fix what fails. They do not appear in the reply.
 - Every bracketed fact is listed under "To confirm".
 - Nothing exceeds a stated length limit.
 - No message blames the user.
-- Messages meet the reading level for the audience.
+- Messages meet the reading level for the audience. Copy that is not English carries no grade.
 
 ## Slop to cut
 

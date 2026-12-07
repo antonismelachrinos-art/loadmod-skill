@@ -8,6 +8,9 @@
 |---|---|---|---|---|---|---|
 | 1 | | | | | | |
 
+## Design notes (not WCAG failures)
+- [what an exception covers but still gets in the way, such as unreadable disabled text, with the fix. Leave the section out when there are none.]
+
 ## Passed
 [One or two lines.]
 

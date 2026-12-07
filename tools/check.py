@@ -95,6 +95,8 @@ def check_scripts():
     run([py, 'copy_lengths.py', 'ios-sub', 'Appointments and invoices'], 0, 'within')
     run([py, 'copy_lengths.py', 'ios-sub', 'Move appointments, pay invoices'], 1, 'OVER')
     run([py, 'readability.py', '--target', '8', "We couldn't load the free times. Your appointment hasn't changed."], 0, 'meets')
+    run([py, 'readability.py', '--target', '6', 'Θέλετε να αλλάξετε την ώρα; Το ραντεβού σας δεν άλλαξε.'], 0, 'Sentences: 2.')
+    run([py, 'readability.py', '--lang', 'fr', "Nous n'avons pas pu charger les horaires."], 0, 'No grade')
     ex = (SKILL / 'assets/examples/motion.md').read_text()
     css = '\n'.join(re.findall(r'```css\n(.*?)```', ex, re.S))
     tmp = ROOT / 'tools' / '.motion-example.css'

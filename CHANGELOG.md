@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `access`: each check now lists what the criterion does not apply to (disabled controls, logos, links in a sentence, browser-default controls and the rest), and anything an exception covers is reported as a design note, not as a WCAG failure. Before, the command asked for contrast on disabled states with no word on their exemption.
+- `words`, `copy` and `readability.py`: the reading grade is given for English only. For other languages the script prints sentence lengths and no grade, takes `--lang`, and in Greek text counts `;` as the end of a sentence. Before, it printed a US school grade for any language and missed Greek questions.
+- `flow`: a missing rule still gets its branch, marked "(assumed)", but its value is now a [slot] to confirm, never a plausible number. This matches the shared reply rules and the command's own example.
 - `motion_lint.py` counted animation and transition delays as durations, and split easing functions such as `cubic-bezier()` at their commas. It now checks only the duration of each part. Found while adding motion to loadmod.com.
 
 ## 1.0.0 — 2026-12

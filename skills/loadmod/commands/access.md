@@ -27,18 +27,20 @@ If you only have an image, sample the colours from it, say that they were sample
 
 **Measurable from a design**
 
-| Area | Check | Criterion |
-|---|---|---|
-| Text contrast | 4.5:1 for normal text. 3:1 for large text: 24 px regular, or 18.66 px bold, and above. | 1.4.3 |
-| Non-text contrast | 3:1 for the visual information needed to identify controls and their states, and for meaningful graphics | 1.4.11 |
-| Colour alone | Selection, errors, status and links in text have a second cue such as an icon, text or underline | 1.4.1 |
-| Target size | At least 24 by 24 CSS px, or enough spacing around smaller targets. Platform guidance is larger: 44 pt on iOS, 48 dp on Android. | 2.5.8 |
-| Focus state | A visible focus state is designed for every interactive element | 2.4.7 |
-| Labels | Every input has a visible, persistent label. Placeholder text is not a label. | 3.3.2 |
-| Errors | Errors are identified in text, next to the field, with a suggestion for fixing them | 3.3.1, 3.3.3 |
-| Headings | Headings describe their sections | 2.4.6 |
-| Images | Meaningful images have a text alternative written, and text is not baked into images | 1.1.1, 1.4.5 |
-| Gestures | Dragging and multi-finger gestures have a single-tap alternative | 2.5.7, 2.5.1 |
+| Area | Check | Criterion | Does not apply to |
+|---|---|---|---|
+| Text contrast | 4.5:1 for normal text. 3:1 for large text: 24 px regular, or 18.66 px bold, and above. | 1.4.3 | Text in a disabled control, a logo or brand name, pure decoration, and incidental text inside a photo |
+| Non-text contrast | 3:1 for the visual information needed to identify controls and their states, and for meaningful graphics | 1.4.11 | Disabled controls, controls left in the browser's default style, and graphics whose look is essential, such as a logo, a flag or a photo |
+| Colour alone | Selection, errors, status and links in text have a second cue such as an icon, text or underline | 1.4.1 | A link whose colour differs from the text around it by 3:1 or more: that difference counts as the second cue. An underline is still the clearer design. |
+| Target size | At least 24 by 24 CSS px. Platform guidance is larger: 44 pt on iOS, 48 dp on Android. | 2.5.8 | A smaller target with enough spacing: a 24 px circle centred on it touches no other target and no other such circle. A link in a sentence. A control left at the browser's default size. A target with an equivalent control on the same page that meets the size. A presentation that is essential or required by law. |
+| Focus state | A visible focus state is designed for every interactive element | 2.4.7 | Nothing |
+| Labels | Every input has a visible, persistent label. Placeholder text is not a label. | 3.3.2 | Nothing |
+| Errors | Errors are identified in text, next to the field, with a suggestion for fixing them | 3.3.1, 3.3.3 | A suggestion that would weaken security or defeat the purpose of the content |
+| Headings | Headings describe their sections | 2.4.6 | Nothing |
+| Images | Meaningful images have a text alternative written, and text is not baked into images | 1.1.1, 1.4.5 | Decorative images, which need no alternative. Logos, which may contain text. |
+| Gestures | Dragging and multi-finger gestures have a single-tap alternative | 2.5.7, 2.5.1 | A drag or gesture that is essential to the function |
+
+**A failure, or a design note.** Read the last column before failing anything. Report a WCAG failure only when the criterion applies to the element. When an exception covers it and it still gets in someone's way, such as a disabled button nobody can read or a link in a sentence that is hard to hit, report it as a design note: say that it is not a WCAG failure, say what it costs the person, and give the fix. Keep failures and design notes in separate lists, so nobody reads a note as a breach.
 
 **Flag as a risk; verify in the build**
 
@@ -54,7 +56,7 @@ python3 scripts/contrast.py "#6B7280" "#FFFFFF"
 
 The script prints the ratio and the result against each threshold. It truncates and does not round up, because 4.49:1 does not pass 4.5:1. If you cannot run code, calculate with the WCAG relative-luminance formula and say the ratio was calculated by hand.
 
-Check each text colour against every background it sits on, in every state that was designed (hover, pressed, selected, disabled, error) and in each theme. A grey that passes on white often fails on a tinted surface. For text on an image or gradient, measure against the lightest and darkest areas behind it.
+Check each text colour against every background it sits on, in every state that was designed (hover, pressed, selected, error) and in each theme. Measure disabled states too, but report a low ratio there as a design note: 1.4.3 and 1.4.11 do not apply to disabled controls. A grey that passes on white often fails on a tinted surface. For text on an image or gradient, measure against the lightest and darkest areas behind it.
 
 When the design exists as HTML and you can run code, `node scripts/screenshot.mjs page.html out.png 320 700 --grey` renders it at a narrow width and in grey, which shows reflow problems and cues that depend on colour.
 
@@ -84,6 +86,7 @@ Check these yourself. Fix what fails. They do not appear in the reply.
 - Every contrast finding has both colour values and a calculated ratio.
 - Every proposed colour has its own calculated ratio, against each background it will sit on.
 - Every finding names an element and a criterion.
+- No failure cites a criterion whose exception covers the element. Those are design notes, in their own list.
 - The reply makes no claim of compliance.
 - It says what only the build can prove.
 - Colours sampled from an image are described as sampled.

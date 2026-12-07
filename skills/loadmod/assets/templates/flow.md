@@ -30,7 +30,7 @@ Prevented by design: [the errors the flow rules out, and how]
 - [each one, including the unsuccessful ones]
 
 ## Rules I assumed
-- [any rule that was not supplied]
+- [any rule that was not supplied, with its value left as a slot and who could settle it]
 
 ## Diagram
 

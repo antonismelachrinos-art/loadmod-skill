@@ -25,6 +25,24 @@ Claude Code, as a plugin with updates:
 
 Installed as a plugin, the slash command carries the plugin's name: `/loadmod:loadmod critique …`. Plain-language requests work the same either way. You can also copy `skills/loadmod` into your project's skills folder.
 
+### Review and learning
+
+Before a full reply reaches you, Loadmod checks it for invented facts and promises, accessibility and harm, anything the request asked for and the reply missed, and the mistakes in its known-failures files. The checks are in `skills/loadmod/references/reviewer.md`. With the reviewer agent installed, a separate agent with a fresh context runs them; without it, the assistant runs them itself. The agent reads its checks from the installed skill, so updating the skill updates the reviewer too.
+
+The Claude Code plugin includes the agent. With any other install, Loadmod offers to add it the first time it runs, and copies it only if you say yes. To add it yourself:
+
+```bash
+# Claude Code (npx install), Cursor, Grok Build
+curl -fsSL https://raw.githubusercontent.com/loadmod/loadmod/main/skills/loadmod/agents/loadmod-reviewer.md \
+  --create-dirs -o ~/.claude/agents/loadmod-reviewer.md
+
+# Codex
+curl -fsSL https://raw.githubusercontent.com/loadmod/loadmod/main/skills/loadmod/agents/loadmod-reviewer.toml \
+  --create-dirs -o ~/.codex/agents/loadmod-reviewer.toml
+```
+
+When you correct something that should stick, such as a term, a rule or how you want replies, Loadmod adds one line to `.loadmod/learnings.md` in your project, tells you, and reads the file before every command. Edit or delete any line. Commit the file to share it with your team, or add it to `.gitignore` to keep it yours. `/loadmod init` moves the lines that still hold into `product-context.md`.
+
 ## Use
 
 ```text

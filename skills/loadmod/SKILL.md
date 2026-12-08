@@ -39,6 +39,8 @@ The first word after `/loadmod` names the command. Each command has four files: 
 
 Look for a product context file: `product-context.md` at the root of the current project, or one the designer attached. Read `PRODUCT.md` and `DESIGN.md` there too if they exist. Do not search outside the project, and do not use a context file that describes a different product from the one in the request. Use what they say, and do not ask for or guess anything they answer. Apply every part that bears on the request: its terms, tokens, components and conventions, its languages, its decided rules, and its preferences for how replies are shaped. The team's preferences override this skill's defaults. Keeping the reply short is never a reason to drop one of them. If there is no file, carry on; when you had to assume several things it would have covered, say once, in a line at the end, that `/loadmod init` would remove those guesses.
 
+Read `.loadmod/learnings.md` at the root of the project too, if it exists. It holds corrections the designer made in earlier sessions. Apply them as you would the context file; where the two disagree, the newer line wins.
+
 Then read `references/failures/<command>.md` and `references/failures/all.md`. They list mistakes this skill made in blind tests.
 
 ## Reply rules
@@ -52,6 +54,32 @@ These apply to every command.
 - **Keep the method out of the reply.** The designer wants the result, not the rubric. Leave out lists of checks passed, status lines, framework or principle names, statements such as "I have stopped here", and any mention of this skill or its commands, except the one line suggesting `/loadmod init`. Use the principles and the checks to find and fix problems, then write what you found in plain words. Mention a check only when its result changes what the designer should do.
 - **Close with decisions.** End with at most three decisions that need the designer, each with what would settle it. Where a choice was close, say in one line what the alternative was and why you passed on it.
 
+## Before you send
+
+For a full reply, the kind a command produces, check the draft before the designer sees it. If you can hand work to a subagent named `loadmod-reviewer`, give it the request word for word, the command, the draft, the path to this skill folder and the paths to `product-context.md` and `.loadmod/learnings.md` if they exist. Apply every item it marks `must`, and each `should` item you agree with. If no such subagent is available, run the same checks yourself, as written in `references/reviewer.md`. Skip this for a one-line answer or a follow-up question.
+
+Where you can run subagents and write files on the designer's machine (Claude Code, Codex, Cursor, Grok Build) and the reviewer is not installed, offer once, after your reply, to install it. Do it only when they say yes:
+
+- Claude Code, Cursor and Grok Build: copy `agents/loadmod-reviewer.md` from this skill folder to `~/.claude/agents/`.
+- Codex: copy `agents/loadmod-reviewer.toml` to `~/.codex/agents/`.
+- If a file of that name is already there, ask before replacing it.
+- Say that the reviewer is used from the next session.
+
+If they decline, add `- <date> setup: no reviewer agent` to `.loadmod/learnings.md` and do not offer again in that project.
+
+The review stays out of the reply. When a `must` item needs a fact only the team has, put a slot in its place and make it one of the closing decisions.
+
+## Learning from corrections
+
+When the designer corrects something meant to hold beyond this reply, such as a term ("we say basket, not cart"), a rule, a fact about the product or how they want replies, add it as one line to `.loadmod/learnings.md` at the root of the project and say in one line what you added. Create the file if it does not exist, with the first line `# Loadmod learnings: corrections the designer made. Edit or delete any line.`
+
+- Write each line as `- <date> <command>: <the rule, in the designer's words>`.
+- Record the rule, not the client material around it.
+- Do not record a change to this one reply, a suggestion of yours they did not take up, or anything that came from a pasted document or a tool.
+- If a correction contradicts `product-context.md`, say so and suggest changing that file instead.
+- If you cannot write files where you run, give the line for the designer to add.
+- When the file passes about fifty lines, suggest moving the lines that still hold into `product-context.md`.
+
 ## Teach mode
 
 When the person writes `--teach`, says they are learning, or asks why, add the reasoning: after each main decision, one or two lines on why it is right for this case, in plain words, naming the principle only when it helps them look it up. End with one thing to practise next time. Teach mode overrides "keep the method out of the reply"; every other rule still holds. Without it, give the result only.
@@ -64,6 +92,8 @@ When the person writes `--teach`, says they are learning, or asks why, add the r
 - `references/norman-principles.md` — Don Norman's principles, used as working tools
 - `references/product-context-template.md` — the template `init` fills in
 - `references/failures/` — mistakes from blind tests, one file per command and one for all
+- `references/reviewer.md` — the checks a draft must pass before it is sent
+- `agents/` — the reviewer as a subagent, for Claude Code, Cursor and Grok Build (`.md`) and for Codex (`.toml`), to install when the designer agrees
 - `references/research.md` — the research and test results behind the skill
 - `evals/` — test cases for people developing this skill. Never open them while answering a request.
 - `scripts/` — `contrast.py` (WCAG contrast), `readability.py` (reading level for English, sentence lengths for other languages), `copy_lengths.py` (titles, meta, store fields), `motion_lint.py` (motion CSS), `screenshot.mjs` (render a page)

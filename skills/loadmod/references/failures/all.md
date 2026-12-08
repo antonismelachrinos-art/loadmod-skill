@@ -8,3 +8,5 @@ Mistakes from blind tests against the same assistant without this skill, and wha
 - Printed its own checklist and framework labels in the reply. Graders read them as filler.
 - Left blanks or asked for another round after the designer said "go ahead". Make the call and mark it.
 - The worked example broke the command's own rules. Treat the example as a guide to size and tone, and still run the checks.
+- In a Codex test, ended on the closing decisions and left out the one-time offer to install the reviewer, so the reviewer was never installed. The offer is the last line, after the decisions.
+- Wrote "(assumed)" in English inside a Greek reply. Markers and slots follow the language of the reply.

@@ -144,6 +144,12 @@ def check_manifests(fm):
         fail(f'CHANGELOG.md has no entry for {version}')
 
 
+def check_agents():
+    r = subprocess.run([sys.executable, str(ROOT / 'tools' / 'build_agents.py'), '--check'], capture_output=True, text=True)
+    if r.returncode != 0:
+        fail(r.stdout.strip() or r.stderr.strip())
+
+
 def check_zip():
     r = subprocess.run([sys.executable, str(ROOT / 'tools' / 'build_zip.py'), '--check'], capture_output=True, text=True)
     if r.returncode != 0:
@@ -160,13 +166,14 @@ def main():
     check_scripts()
     n = check_evals()
     check_manifests(fm)
+    check_agents()
     check_zip()
     if problems:
         print(f'{len(problems)} problem(s):')
         for p in problems:
             print(' -', p)
         return 1
-    print(f'All checks passed: {len(commands)} commands, {n} test cases, scripts, manifests, download zip.')
+    print(f'All checks passed: {len(commands)} commands, {n} test cases, scripts, manifests, reviewer agent, download zip.')
     return 0
 
 

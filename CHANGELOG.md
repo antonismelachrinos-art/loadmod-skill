@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Review before sending: a full reply is checked against `references/reviewer.md` (invention and unstated promises, harm and accessibility, the request, the team context, the known failures, the reply rules) before the designer sees it. Where a `loadmod-reviewer` subagent is installed, it runs the checks with a fresh context and returns `PASS` or a ranked list of fixes; elsewhere the assistant runs them itself.
+- The reviewer agent ships as `agents/loadmod-reviewer.md` (Claude Code plugin; Cursor and Grok Build read it from `.claude/agents/`) and `codex/agents/loadmod-reviewer.toml` (Codex), both generated from the one source by `tools/build_agents.py`. `tools/check.py` fails if they fall behind.
+- Learning from corrections: a correction meant to last is written as one line to `.loadmod/learnings.md` in the project, read before every command, and folded into `product-context.md` by `init`.
 - `site/loadmod.zip`: the skill as one upload for Claude and ChatGPT, built by `tools/build_zip.py` without the test cases. `tools/check.py` fails if it falls behind the skill. Install steps for every assistant are at loadmod.com/install.
 - `access`: each check now lists what the criterion does not apply to (disabled controls, logos, links in a sentence, browser-default controls and the rest), and anything an exception covers is reported as a design note, not as a WCAG failure. Before, the command asked for contrast on disabled states with no word on their exemption.
 - `words`, `copy` and `readability.py`: the reading grade is given for English only. For other languages the script prints sentence lengths and no grade, takes `--lang`, and in Greek text counts `;` as the end of a sentence. Before, it printed a US school grade for any language and missed Greek questions.

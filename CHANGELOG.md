@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The one-time offer to install the reviewer is now part of the closing rule, as the reply's last line. In a Codex test the reply ended on its decisions and never made the offer. Markers such as "(assumed)" and the words in [slots] now follow the language of the reply.
 - Review before sending: a full reply is checked against `references/reviewer.md` (invention and unstated promises, harm and accessibility, the request, the team context, the known failures, the reply rules) before the designer sees it. Where a `loadmod-reviewer` subagent is installed, it runs the checks with a fresh context and returns `PASS` or a ranked list of fixes; elsewhere the assistant runs them itself.
 - The reviewer agent comes with the Claude Code plugin (`agents/loadmod-reviewer.md`). Installed any other way, the skill carries the agent in `skills/loadmod/agents/` (`.md` for Claude Code, Cursor and Grok Build, `.toml` for Codex) and offers once to copy it into place, only on a yes. The agent files only point to `references/reviewer.md`, so an installed reviewer follows the skill's updates. `tools/build_agents.py` writes them and `tools/check.py` fails if they fall behind.
 - Learning from corrections: a correction meant to last is written as one line to `.loadmod/learnings.md` in the project, read before every command, and folded into `product-context.md` by `init`.

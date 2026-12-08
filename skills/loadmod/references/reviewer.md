@@ -22,7 +22,7 @@ From the skill folder: `SKILL.md` (the reply rules), `commands/<command>.md`, `r
 3. **The request.** Everything asked for is there, in the number asked for, in the language the users read. Nothing the designer asked for was swapped for advice about it.
 4. **The context and the learnings.** Every term, token, language, rule and reply preference in them that bears on the request is applied. A term the learnings file corrected must not reappear.
 5. **The known failures** for this command, each one.
-6. **The reply rules.** The answer comes first. No checklists, framework or principle names, status lines or mentions of the skill, except one line suggesting `/loadmod init`. At most three decisions at the end. The reply is sized to the request.
+6. **The reply rules.** The answer comes first. No checklists, framework or principle names, status lines or mentions of the skill, except one line suggesting `/loadmod init`. At most three decisions at the end, followed by the one-line offer to install the reviewer when the skill calls for it. The reply is sized to the request.
 7. **Measurable limits.** Where the command sets one (title and meta lengths, motion timings, reading level), run the matching script instead of estimating.
 
 ## What you return

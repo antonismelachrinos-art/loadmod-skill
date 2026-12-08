@@ -63,6 +63,7 @@ Where you can run subagents and write files on the designer's machine (Claude Co
 - Claude Code, Cursor and Grok Build: copy `agents/loadmod-reviewer.md` from this skill folder to `~/.claude/agents/`.
 - Codex: copy `agents/loadmod-reviewer.toml` to `~/.codex/agents/`.
 - If a file of that name is already there, ask before replacing it.
+- If you cannot write outside the project, give the designer the command to run in a terminal, with the real path of this skill folder: `mkdir -p ~/.codex/agents && cp <skill folder>/agents/loadmod-reviewer.toml ~/.codex/agents/` for Codex, or `mkdir -p ~/.claude/agents && cp <skill folder>/agents/loadmod-reviewer.md ~/.claude/agents/` for the others.
 - Say that the reviewer is used from the next session.
 
 If they decline, add `- <date> setup: no reviewer agent` to `.loadmod/learnings.md` and do not offer again in that project.

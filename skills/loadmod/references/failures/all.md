@@ -10,3 +10,4 @@ Mistakes from blind tests against the same assistant without this skill, and wha
 - The worked example broke the command's own rules. Treat the example as a guide to size and tone, and still run the checks.
 - In a Codex test, ended on the closing decisions and left out the one-time offer to install the reviewer, so the reviewer was never installed. The offer is the last line, after the decisions.
 - Wrote "(assumed)" in English inside a Greek reply. Markers and slots follow the language of the reply.
+- In Codex, the designer said yes to installing the reviewer, but nothing was written to `~/.codex/agents/`: the sandbox keeps writes inside the project. When the copy cannot be made, give the terminal command instead.

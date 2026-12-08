@@ -50,6 +50,7 @@
 <a href="#gemini">Gemini CLI</a>
 <a href="#others">Other tools</a>
 <a href="#by-hand">By hand</a>
+<a href="#reviewer">Reviewer agent</a>
 <a href="#update">Update or remove</a>
 </nav>
 </div>
@@ -65,7 +66,7 @@
 <li>Run it in a terminal. It needs Node.js, which brings <code>npx</code>.</li>
 <li>The first time, npm asks <q>Need to install the following packages: skills… Ok to proceed?</q> Type <kbd>y</kbd> and press Enter. Any other answer stops it with <q>canceled</q>.</li>
 <li>Pick your assistants from the list it shows, then choose this project or all projects (global).</li>
-<li>The first time Loadmod answers, it offers to add its reviewer agent, which checks each full reply before you see it. It copies the agent only if you say yes.</li>
+<li>The first time Loadmod answers, it offers to add its <a href="#reviewer">reviewer agent</a>, which checks each full reply before you see it. It adds it only if you say yes, or gives you the command when it cannot.</li>
 </ol>
 <p class="note">To skip the questions, name the assistant and install for all projects, for example <code>npx skills add loadmod/loadmod -a claude-code -g</code>. The id for each assistant is in its card below.</p>
 <p class="note">The <code>skills</code> tool sends anonymous usage data to skills.sh. Set <code>DISABLE_TELEMETRY=1</code> to turn it off. <a href="/privacy">What it sends</a>.</p>
@@ -199,6 +200,27 @@
 </div>
 <h3 class="sub-title">If your assistant has no skills feature</h3>
 <p class="body">Add <code>SKILL.md</code> and <code>PRINCIPLES.md</code> from the zip to a project or custom assistant as its instructions. The commands will work in part: the scripts that measure contrast and reading level won’t run, and the assistant won’t open the other files on its own.</p>
+</div>
+</section>
+
+<section class="doc-section" id="reviewer" aria-labelledby="reviewer-title">
+<div class="wrap">
+<p class="label">Optional</p>
+<h2 id="reviewer-title">The reviewer agent</h2>
+<p class="body">Before a full reply reaches you, Loadmod checks it for invented facts and promises, accessibility, anything you asked for that is missing, and its own known mistakes. The reviewer agent runs those checks in a separate agent that has not seen the conversation, so it catches what the writer missed. Without it, the assistant runs the same checks itself.</p>
+<div class="tools">
+<div class="tool">
+<h3>Claude Code, Grok Build, Cursor</h3>
+<p class="meta">The Claude Code plugin already includes it.</p>
+<div class="command long"><code id="cmd-rev-claude">mkdir <span class="nw">-p</span> ~/.claude/agents &amp;&amp; curl <span class="nw">-fsSL</span> https://raw.githubusercontent.com/loadmod/loadmod/main/skills/loadmod/agents/loadmod-reviewer.md <span class="nw">-o</span> ~/.claude/agents/loadmod-reviewer.md</code><button class="copy" type="button" data-copy="cmd-rev-claude" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+</div>
+<div class="tool">
+<h3>Codex</h3>
+<p class="meta">Codex calls it on its own once it is in place.</p>
+<div class="command long"><code id="cmd-rev-codex">mkdir <span class="nw">-p</span> ~/.codex/agents &amp;&amp; curl <span class="nw">-fsSL</span> https://raw.githubusercontent.com/loadmod/loadmod/main/skills/loadmod/agents/loadmod-reviewer.toml <span class="nw">-o</span> ~/.codex/agents/loadmod-reviewer.toml</code><button class="copy" type="button" data-copy="cmd-rev-codex" aria-label="Copy command"><svg class="i-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A1.5 1.5 0 0 0 5.5 15"/></svg><svg class="i-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button></div>
+</div>
+</div>
+<p class="note">Run the command in a terminal, then start a new session. The first time Loadmod answers without the reviewer, it offers to add it and gives you this command when it cannot copy the file itself. Claude and ChatGPT in the app have no agents; the checks run there all the same.</p>
 </div>
 </section>
 

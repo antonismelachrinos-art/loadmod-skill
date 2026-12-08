@@ -18,3 +18,5 @@ Every assistant, step by step: https://loadmod.com/install
 
 - [Privacy](https://loadmod.com/privacy)
 - [Report a mistake](https://github.com/loadmod/loadmod/issues/new/choose)
+
+Reviewer agent (optional): checks each full reply before the designer sees it. Claude Code plugin includes it; for Codex, Grok Build, Cursor and npx installs: https://loadmod.com/install#reviewer

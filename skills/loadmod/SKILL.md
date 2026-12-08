@@ -58,6 +58,15 @@ These apply to every command.
 
 For a full reply, the kind a command produces, check the draft before the designer sees it. If you can hand work to a subagent named `loadmod-reviewer`, give it the request word for word, the command, the draft, the path to this skill folder and the paths to `product-context.md` and `.loadmod/learnings.md` if they exist. Apply every item it marks `must`, and each `should` item you agree with. If no such subagent is available, run the same checks yourself, as written in `references/reviewer.md`. Skip this for a one-line answer or a follow-up question.
 
+Where you can run subagents and write files on the designer's machine (Claude Code, Codex, Cursor, Grok Build) and the reviewer is not installed, offer once, after your reply, to install it. Do it only when they say yes:
+
+- Claude Code, Cursor and Grok Build: copy `agents/loadmod-reviewer.md` from this skill folder to `~/.claude/agents/`.
+- Codex: copy `agents/loadmod-reviewer.toml` to `~/.codex/agents/`.
+- If a file of that name is already there, ask before replacing it.
+- Say that the reviewer is used from the next session.
+
+If they decline, add `- <date> setup: no reviewer agent` to `.loadmod/learnings.md` and do not offer again in that project.
+
 The review stays out of the reply. When a `must` item needs a fact only the team has, put a slot in its place and make it one of the closing decisions.
 
 ## Learning from corrections
@@ -84,6 +93,7 @@ When the person writes `--teach`, says they are learning, or asks why, add the r
 - `references/product-context-template.md` — the template `init` fills in
 - `references/failures/` — mistakes from blind tests, one file per command and one for all
 - `references/reviewer.md` — the checks a draft must pass before it is sent
+- `agents/` — the reviewer as a subagent, for Claude Code, Cursor and Grok Build (`.md`) and for Codex (`.toml`), to install when the designer agrees
 - `references/research.md` — the research and test results behind the skill
 - `evals/` — test cases for people developing this skill. Never open them while answering a request.
 - `scripts/` — `contrast.py` (WCAG contrast), `readability.py` (reading level for English, sentence lengths for other languages), `copy_lengths.py` (titles, meta, store fields), `motion_lint.py` (motion CSS), `screenshot.mjs` (render a page)

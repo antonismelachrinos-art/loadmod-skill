@@ -27,17 +27,17 @@ Installed as a plugin, the slash command carries the plugin's name: `/loadmod:lo
 
 ### Review and learning
 
-Before a full reply reaches you, Loadmod checks it for invented facts and promises, accessibility and harm, anything the request asked for and the reply missed, and the mistakes in its known-failures files. The checks are in `skills/loadmod/references/reviewer.md`. With the reviewer agent installed, a separate agent with a fresh context runs them; without it, the assistant runs them itself.
+Before a full reply reaches you, Loadmod checks it for invented facts and promises, accessibility and harm, anything the request asked for and the reply missed, and the mistakes in its known-failures files. The checks are in `skills/loadmod/references/reviewer.md`. With the reviewer agent installed, a separate agent with a fresh context runs them; without it, the assistant runs them itself. The agent reads its checks from the installed skill, so updating the skill updates the reviewer too.
 
-The Claude Code plugin includes the agent. For other installs, add it once:
+The Claude Code plugin includes the agent. With any other install, Loadmod offers to add it the first time it runs, and copies it only if you say yes. To add it yourself:
 
 ```bash
 # Claude Code (npx install), Cursor, Grok Build
-curl -fsSL https://raw.githubusercontent.com/loadmod/loadmod/main/agents/loadmod-reviewer.md \
+curl -fsSL https://raw.githubusercontent.com/loadmod/loadmod/main/skills/loadmod/agents/loadmod-reviewer.md \
   --create-dirs -o ~/.claude/agents/loadmod-reviewer.md
 
 # Codex
-curl -fsSL https://raw.githubusercontent.com/loadmod/loadmod/main/codex/agents/loadmod-reviewer.toml \
+curl -fsSL https://raw.githubusercontent.com/loadmod/loadmod/main/skills/loadmod/agents/loadmod-reviewer.toml \
   --create-dirs -o ~/.codex/agents/loadmod-reviewer.toml
 ```
 

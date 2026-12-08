@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The reviewer's fixes now pass the same invention check as the draft: a fix uses a slot or a supplied value, never a new number, time, limit or promise. In a test it had proposed "a few minutes" in place of an invented "5 minutes". The writer also turns any such value into a slot.
+
 ## 1.1.0 — 2026-12-08
 
 - Where the assistant cannot write outside the project, as in the Codex sandbox, the reviewer offer now gives the one-line terminal command that copies the agent into place.

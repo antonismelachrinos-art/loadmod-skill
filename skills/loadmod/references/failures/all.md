@@ -11,3 +11,4 @@ Mistakes from blind tests against the same assistant without this skill, and wha
 - In a Codex test, ended on the closing decisions and left out the one-time offer to install the reviewer, so the reviewer was never installed. The offer is the last line, after the decisions.
 - Wrote "(assumed)" in English inside a Greek reply. Markers and slots follow the language of the reply.
 - In Codex, the designer said yes to installing the reviewer, but nothing was written to `~/.codex/agents/`: the sandbox keeps writes inside the project. When the copy cannot be made, give the terminal command instead.
+- The reviewer's own fix invented a time: it proposed "No email within a few minutes?" in place of an invented "5 minutes". Its fixes pass the same invention check as the draft.

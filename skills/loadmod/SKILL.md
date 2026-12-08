@@ -56,7 +56,7 @@ These apply to every command.
 
 ## Before you send
 
-For a full reply, the kind a command produces, check the draft before the designer sees it. If you can hand work to a subagent named `loadmod-reviewer`, give it the request word for word, the command, the draft, the path to this skill folder and the paths to `product-context.md` and `.loadmod/learnings.md` if they exist. Apply every item it marks `must`, and each `should` item you agree with. If no such subagent is available, run the same checks yourself, as written in `references/reviewer.md`. Skip this for a one-line answer or a follow-up question.
+For a full reply, the kind a command produces, check the draft before the designer sees it. If you can hand work to a subagent named `loadmod-reviewer`, give it the request word for word, the command, the draft, the path to this skill folder and the paths to `product-context.md` and `.loadmod/learnings.md` if they exist. Apply every item it marks `must`, and each `should` item you agree with. A fix that brings in a value nobody supplied becomes a slot instead. If no such subagent is available, run the same checks yourself, as written in `references/reviewer.md`. Skip this for a one-line answer or a follow-up question.
 
 Where you can run subagents and write files on the designer's machine (Claude Code, Codex, Cursor, Grok Build) and the reviewer is not installed, offer once, in the last line of the reply, to install it. Do it only when they say yes:
 

@@ -33,7 +33,9 @@ For `FIX`, list up to seven items, most serious first. Each item gives:
 
 - the quoted words from the draft, or the missing item;
 - which check above it fails, in plain words;
-- the change to make, specific enough to apply without asking: the slot to put in, the value to use, the line to cut.
+- the change to make, specific enough to apply without asking: the slot to put in, the line to cut, or a value taken from the request, the context or the learnings, quoting where it came from.
+
+Your fixes pass check 1 too. Never propose a number, time, limit, price or promise that nobody supplied, not even as "a few minutes" or "usually": put a slot there instead.
 
 Mark the items under checks 1 to 4 as `must`: a correction the designer already made must never come back. Mark the rest `should`.
 

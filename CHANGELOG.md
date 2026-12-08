@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 — 2026-12-08
 
 - Where the assistant cannot write outside the project, as in the Codex sandbox, the reviewer offer now gives the one-line terminal command that copies the agent into place.
 - The one-time offer to install the reviewer is now part of the closing rule, as the reply's last line. In a Codex test the reply ended on its decisions and never made the offer. Markers such as "(assumed)" and the words in [slots] now follow the language of the reply.

@@ -40,7 +40,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 200 words. A full flow runs to about 500 to 900 words, with the step table first.
+- **Length.** A short form fits in about 200 words. A full flow stays under 650 words, with the step table first. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

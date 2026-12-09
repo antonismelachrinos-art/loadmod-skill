@@ -51,7 +51,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 150 words. A full deck runs to about 500 to 900 words, most of it the copy itself.
+- **Length.** A short form fits in about 150 words. A full deck stays under 700 words, most of it the copy itself. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

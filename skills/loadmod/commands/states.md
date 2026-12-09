@@ -56,7 +56,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 300 words. A full matrix is usually 12 to 25 rows and under 900 words. A longer list is acceptable only when every row needs designing; lead with the rows that matter most.
+- **Length.** A short form fits in about 300 words. A full matrix is usually 12 to 25 rows and stays under 700 words. A longer list is acceptable only when every row needs designing; lead with the rows that matter most. Count it with `scripts/reply_length.py`. To fit, shorten the descriptions of when a state occurs, never the words the user reads in error and edge states.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

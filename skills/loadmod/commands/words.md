@@ -55,7 +55,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 120 words. In a full form the copy takes the space it needs and the commentary stays small: a reason only where the wording is not obvious.
+- **Length.** A short form fits in about 120 words. A full form stays under 650 words: the copy takes the space it needs and the commentary stays small, a reason only where the wording is not obvious. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

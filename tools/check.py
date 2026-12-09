@@ -106,7 +106,16 @@ def check_scripts():
     tmp.write_text('.a{transition: all 900ms cubic-bezier(.34,1.56,.64,1)}')
     run([py, 'motion_lint.py', str(tmp)], 1)
     tmp.unlink()
-    for s in ('contrast.py', 'readability.py', 'copy_lengths.py', 'motion_lint.py'):
+    tmp = ROOT / 'tools' / '.reply.md'
+    tmp.write_text('# Brief\n' + 'word ' * 380 + '\n```css\n' + 'x ' * 500 + '\n```\n')
+    run([py, 'reply_length.py', 'frame', str(tmp)], 0, 'within the 400-word limit')
+    tmp.write_text('# Brief\n' + 'word ' * 420)
+    run([py, 'reply_length.py', 'frame', str(tmp)], 1, 'OVER')
+    tmp.unlink()
+    run([py, 'reply_length.py', 'nosuch', '-'], 2)
+    for c in ('access', 'component', 'copy', 'critique', 'flow', 'frame', 'layout', 'look', 'map', 'motion', 'page', 'screen', 'states', 'words'):
+        run([py, 'reply_length.py', '--list'], 0, c + ' ')
+    for s in ('contrast.py', 'readability.py', 'copy_lengths.py', 'motion_lint.py', 'reply_length.py'):
         run([py, s, '--help'], 0)
 
 

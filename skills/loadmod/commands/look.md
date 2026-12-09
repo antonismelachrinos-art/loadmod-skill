@@ -42,7 +42,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 300 words. A full set of directions runs to about 500 to 900 words, mostly tables and samples.
+- **Length.** A short form fits in about 300 words. A full set of directions stays under 650 words, mostly tables and samples. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

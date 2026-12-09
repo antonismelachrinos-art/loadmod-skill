@@ -44,7 +44,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 200 words. A full page runs to about 600 to 1,000 words, most of it the page's own copy.
+- **Length.** A short form fits in about 200 words. A full page stays under 800 words, most of it the page's own copy. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

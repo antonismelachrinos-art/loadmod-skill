@@ -1,7 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 — 2026-12-09
 
+- Shorter replies. Every command's full reply now has one word limit, about a third lower than before (a landing page 800 words, a critique 600, a state matrix 700, a frame 400). `scripts/reply_length.py` counts a draft against it and lists the longest sections to cut. The skill cuts reasons and repeats first, and never what was asked for, the words users read, a slot or a must-fix. In six test cases that ran longest under 1.1, replies fell from 870–1,390 words to 568–795, all within their limits, and passed 35 of 35 graders after one fix: a state matrix that first cut its error messages to fit now keeps them.
+- The reviewer checks the length with the same script.
+- The Claude Code plugin runs the reviewer on Sonnet. On three drafts it caught nearly every must-fix the largest model caught, in about half the time. Haiku was cheaper but missed an unstated reserved-desk promise. The copy other tools install keeps the tool's own model.
+- Three reviewer test cases in `evals/`: a draft with invented promises, a draft that breaks a learnings line, and a clean draft that should pass.
 - The reviewer's fixes now pass the same invention check as the draft: a fix uses a slot or a supplied value, never a new number, time, limit or promise. In a test it had proposed "a few minutes" in place of an invented "5 minutes". The writer also turns any such value into a slot.
 
 ## 1.1.0 — 2026-12-08

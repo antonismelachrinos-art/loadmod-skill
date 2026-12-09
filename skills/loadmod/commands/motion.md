@@ -41,7 +41,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 200 words. A full spec runs to about 400 to 800 words, mostly the table and the CSS.
+- **Length.** A short form fits in about 200 words. A full spec stays under 600 words, mostly the table; CSS in code blocks is not counted. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

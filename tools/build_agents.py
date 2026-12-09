@@ -41,17 +41,20 @@ If no path is given, look for a folder that holds a `SKILL.md` with `name: loadm
 """
 
 
-def outputs():
-    claude = (
+def claude_agent(model):
+    return (
         '---\n'
         f'name: {NAME}\n'
         f'description: {DESCRIPTION}\n'
         'tools: Read, Grep, Glob, Bash\n'
-        'model: inherit\n'
+        f'model: {model}\n'
         '---\n\n'
         f'<!-- {BANNER} -->\n\n'
         + BODY
     )
+
+
+def outputs():
     codex = (
         f'# {BANNER}\n'
         f'name = {json.dumps(NAME)}\n'
@@ -61,8 +64,12 @@ def outputs():
     )
     skill_agents = ROOT / 'skills' / 'loadmod' / 'agents'
     return {
-        ROOT / 'agents' / f'{NAME}.md': claude,
-        skill_agents / f'{NAME}.md': claude,
+        # The plugin runs only in Claude Code, so it can name a model: Sonnet caught
+        # nearly every must-fix the largest model caught, in half the time or less.
+        # The copy other tools install keeps inherit, as Cursor and Grok Build
+        # name their models differently.
+        ROOT / 'agents' / f'{NAME}.md': claude_agent('sonnet'),
+        skill_agents / f'{NAME}.md': claude_agent('inherit'),
         skill_agents / f'{NAME}.toml': codex,
     }
 

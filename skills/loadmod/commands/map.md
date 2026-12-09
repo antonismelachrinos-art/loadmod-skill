@@ -41,7 +41,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 250 words. A full structure runs to about 400 to 800 words. List only the labels that are uncertain, not every label in the tree.
+- **Length.** A short form fits in about 250 words. A full structure stays under 600 words. List only the labels that are uncertain, not every label in the tree. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

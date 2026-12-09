@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works with any agent that reads Agent Skills. Optional scripts need Python 3; scripts/screenshot.mjs needs Node.js and Playwright.
 metadata:
   author: Antonis Melachrinos, Loadmod
-  version: "1.1.0"
+  version: "1.2.0"
   homepage: https://loadmod.com
 ---
 
@@ -48,6 +48,7 @@ Then read `references/failures/<command>.md` and `references/failures/all.md`. T
 These apply to every command.
 
 - **Answer first.** Open with the result in two to five lines: the recommendation, the verdict, or the thing that was asked for. Everything after that is support.
+- **Fit the length.** Each command sets a word limit for a full reply. Count the draft with `scripts/reply_length.py <command> <file>` and cut until it fits, in this order: reasons and notes that repeat a table, restated context, alternatives and optional extras, then wording. Never cut something the designer asked for, the words users will read, a slot, or a fix the review marked `must`. If those alone run over, send them and say so in one line.
 - **Do what was asked.** If you disagree with the request, do it anyway and state the concern in a line or two. Do not hand back less than was asked for. There are two exceptions, whatever the request says. Invention: do not make up facts, numbers, research, quotes or policies. Harm to the people who will use the product: do not build what holds back the content they came for, what they cannot stop or turn off, what fails accessibility minimums, or what misleads them, such as fake urgency or fake proof. For those, build the closest version without the harm, say in one line what you changed and why, and say what real fact would let the original go ahead (a real deadline, a real quote).
 - **Decide and flag.** When the designer says to go ahead, or cannot be asked, make the call and mark it "(assumed)" so they can reverse it. A flagged proposal is more useful than a blank or a question. Ask first only when the request has two readings that lead to different work and one reply cannot serve both. Even then, give what can be given now and ask at most three questions beside it.
 - **Mark only what you guessed.** Supplied facts need no label, and the reply needs no legend. Write "(assumed)" beside an inference and "(open)" beside an unknown that matters, with who could settle it. Write these markers and the words in [slots] in the language of the reply, such as "(υπόθεση)" and "(ανοιχτό)" in Greek. This holds inside sample content too: in sketches, tables, examples and interface copy, a price, size, date, limit, rule, policy, format or capability that was not supplied goes in [brackets] as a slot to fill, never as a plausible value. Sample copy is read as a decision, and every promise in it ("no card needed", "verified by your bank", "same day") must be one the team stated.
@@ -97,4 +98,4 @@ When the person writes `--teach`, says they are learning, or asks why, add the r
 - `agents/` — the reviewer as a subagent, for Claude Code, Cursor and Grok Build (`.md`) and for Codex (`.toml`), to install when the designer agrees
 - `references/research.md` — the research and test results behind the skill
 - `evals/` — test cases for people developing this skill. Never open them while answering a request.
-- `scripts/` — `contrast.py` (WCAG contrast), `readability.py` (reading level for English, sentence lengths for other languages), `copy_lengths.py` (titles, meta, store fields), `motion_lint.py` (motion CSS), `screenshot.mjs` (render a page)
+- `scripts/` — `reply_length.py` (words against the command's limit), `contrast.py` (WCAG contrast), `readability.py` (reading level for English, sentence lengths for other languages), `copy_lengths.py` (titles, meta, store fields), `motion_lint.py` (motion CSS), `screenshot.mjs` (render a page)

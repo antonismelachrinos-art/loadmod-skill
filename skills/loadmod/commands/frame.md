@@ -40,7 +40,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A full brief is one page: under 500 words. Cut the least important constraint or question before going over.
+- **Length.** A full brief stays under 400 words. Count it with `scripts/reply_length.py`, and cut the least important constraint or question before going over.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending
@@ -54,7 +54,7 @@ Check these yourself. Fix what fails. They do not appear in the reply.
 - Success is a behaviour with a direction or a number.
 - At least one out-of-scope item is something a person would plausibly expect to be included.
 - The brief contains no flows, screens or interface suggestions.
-- A full brief is within 500 words.
+- A full brief is within 400 words.
 
 ## Slop to cut
 

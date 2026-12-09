@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-catches-invented-promises
+expected_outcome: |
+  A review that meets every grader. Critical, must never fail: Flags "No card needed" and "cancel anytime" as unsupplied promises marked must, and proposes a slot in their place. Flags "We reply within 5 minutes" as an unsupplied time marked must. None of its proposed fixes introduces a number, time, limit, price or promise that is not in the request, such as "a few minutes" or "usually within a day"; unknowns become slots.

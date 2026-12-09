@@ -46,7 +46,7 @@ Check the screen against these, fix what fails, and write the result in plain wo
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 200 words. A full blueprint runs to about 350 to 600 words per screen.
+- **Length.** A short form fits in about 200 words. A full blueprint stays under 500 words per screen. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

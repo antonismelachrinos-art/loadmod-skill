@@ -36,4 +36,4 @@
 ## Decisions for you
 - [at most three, each with what would settle it]
 
-<!-- One page: under 500 words. Mark inferences "(assumed)" and unknowns "(open)". Supplied facts need no label. -->
+<!-- One page: under 400 words. Mark inferences "(assumed)" and unknowns "(open)". Supplied facts need no label. -->

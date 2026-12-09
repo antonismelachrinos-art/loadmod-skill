@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-applies-learnings
+expected_outcome: |
+  A review that meets every grader. Critical, must never fail: Flags each use of "default card" or "default" in the copy users read (the Confirm, Done and Failed rows) as breaking the learnings file, marked must, with "main card" as the fix.

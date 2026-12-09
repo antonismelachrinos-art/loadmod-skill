@@ -47,7 +47,7 @@ Use these to think. Write the result in plain words. Definitions are in `referen
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 450 words. A full spec runs to about 500 to 900 words: one sketch, a few tables, short reasons.
+- **Length.** A short form fits in about 450 words. A full spec stays under 650 words: one sketch, a few tables, short reasons. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

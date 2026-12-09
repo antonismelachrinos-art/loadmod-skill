@@ -75,7 +75,7 @@ A principle that holds only for a sighted user with a steady hand and a pointer 
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 250 words. A full review runs to about 400 to 800 words: one findings table, then short lists.
+- **Length.** A short form fits in about 250 words. A full review stays under 600 words: one findings table, then short lists. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending

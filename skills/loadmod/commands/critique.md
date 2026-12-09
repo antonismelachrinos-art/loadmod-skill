@@ -70,7 +70,7 @@ Rate the effect on the user's task. When severity depends on something the mater
 
 ## Shape of the reply
 
-- **Length.** A short form fits in about 150 words. A full critique runs to about 400 to 800 words. Each finding takes two to four lines.
+- **Length.** A short form fits in about 150 words. A full critique stays under 600 words. Each finding takes two to four lines. Count it with `scripts/reply_length.py`.
 - Follow the reply rules in `SKILL.md`.
 
 ## Before sending
